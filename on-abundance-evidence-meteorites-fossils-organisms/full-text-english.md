@@ -6,7 +6,7 @@
 
 ### Text license: Attribution-NonCommercial-ShareAlike 4.0 International.
 
-### Images, unless specified, are licensed with: Attribution-NonCommercial-NoDerivatives 4.0 International
+### Solar Anamnesis image license: Attribution-NonCommercial-NoDerivatives 4.0 International.
 
 ---
 
