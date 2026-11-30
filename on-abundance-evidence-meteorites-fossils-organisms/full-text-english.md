@@ -2283,3 +2283,9 @@ A cross-polarized light version of this thin section can also be seen in gigapix
 [Northwest Africa 4216 Thin Section, visible light.](https://flic.kr/p/2hisyF6)
 
 [Northwest Africa 4216 Thin Section, cross-polarized light.](https://flic.kr/p/2hisytC)
+
+## Video Resources.
+
+[Fossils Found in Meteorites Since 1961. Richard B. Hoover is interviewed by Brian Cory Dobbs.](https://www.youtube.com/watch?v=PAUvDlaTvN8)
+
+[Microfossils and Biomolecules in Meteorites. Open Readings 2018 presentation with slides by Richard B. Hoover](https://www.youtube.com/watch?v=nCZDqOrkXb8)
