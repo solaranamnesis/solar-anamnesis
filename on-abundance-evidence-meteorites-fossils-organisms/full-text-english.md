@@ -239,8 +239,6 @@
       - [The 8-12 μm Silicate Band and the biogenicity of Diatom Silica.](#the-8-12-μm-silicate-band-and-the-biogenicity-of-diatom-silica)
       - [Durability and constancy of the Diatom Form.](#durability-and-constancy-of-the-diatom-form)
       - [Assessment.](#assessment-37)
-    - [1996 - David S. McKay et al., Search for Past Life on Mars: Possible Relic Biogenic Activity in Martian Meteorite ALH84001. Science 273, 924-930 (1996). DOI:10.1126/science.273.5277.924](#1996---david-s-mckay-et-al-search-for-past-life-on-mars-possible-relic-biogenic-activity-in-martian-meteorite-alh84001-science-273-924-930-1996-doi101126science2735277924)
-      - [Assessment.](#assessment-38)
     - [2010 - Bacterial morphologies in carbonaceous meteorites and comet dust by N. Chandra Wickramasinghe (Cardiff Univ. UK), Max K. Wallis (Cardiff Univ. UK), Carl H. Gibson (Univ. Cal. San Diego US), Jamie Wallis (Cardiff Univ. UK), Shirwan Al-Mufti (Cardiff Univ. UK), Nori Miyake (Cardiff Univ. UK) https://arxiv.org/abs/1008.3860](#2010---bacterial-morphologies-in-carbonaceous-meteorites-and-comet-dust-by-n-chandra-wickramasinghe-cardiff-univ-uk-max-k-wallis-cardiff-univ-uk-carl-h-gibson-univ-cal-san-diego-us-jamie-wallis-cardiff-univ-uk-shirwan-al-mufti-cardiff-univ-uk-nori-miyake-cardiff-univ-uk-httpsarxivorgabs10083860)
       - [Wickramasinghe et al. 2010: Bacterial Morphologies in Carbonaceous Meteorites and Comet Dust.](#wickramasinghe-et-al-2010-bacterial-morphologies-in-carbonaceous-meteorites-and-comet-dust)
       - [The Evidence Assembled.](#the-evidence-assembled)
@@ -1918,16 +1916,6 @@ What the paper genuinely contributes is the recognition --- correct in principle
 First, the method is curve-matching: a mixture (here quantified as 60/40) of biological reference materials is set as the null hypothesis and a fit of an astronomical spectrum, and the fit is then read as identification. But an excellent fit with specified ingredients, while compelling is not proof. By the mid-1980s the 2200 Å bump was claimed to be small graphite grains or polycyclic aromatic hydrocarbons, and the 9.7 μm band to "amorphous" silicates. Additionally, the spectroscopic case that organic-type material exists beyond Earth is one thing; the identification of specific intact organisms --- diatoms in the Trapezium --- is quite another. Between them falls, once again, the whole width of paleontological judgement. On the evidence of this paper, the chemical-spectral half of the argument is assembled with competence; the organismal half remains what it was in 1880 --- scientists claiming microorganisms and fossils in various meteorites while being told by other scientists that they know better.
 
 We record, finally, a resonance too pointed to omit. The series began with corals and sponges claimed in the Knyahinya chondrite; it ends, provisionally, with diatoms claimed in interstellar grains. And the first-named author of this paper would later --- on our training knowledge, and to be verified before citation --- renew the claim in its original 1864 theater, reporting supposed fossil microorganisms in the Orgueil and Ivuna carbonaceous chondrites. The circle closes upon the very stone of Berzelius and of the Academy dossier. Whether this strengthens the argument or merely its persistence, we leave to the reader; that the question has outlived every one of its nineteenth-century witnesses is the datum our epilogue must carry.
-
----
-
-### 1996 - David S. McKay et al., Search for Past Life on Mars: Possible Relic Biogenic Activity in Martian Meteorite ALH84001. Science 273, 924-930 (1996). [DOI:10.1126/science.273.5277.924](https://doi.org/10.1126/science.273.5277.924)
-
-...
-
-#### Assessment.
-
-...
 
 ---
 
