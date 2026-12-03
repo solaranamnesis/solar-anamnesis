@@ -2379,6 +2379,6 @@ A cross-polarized light version of this thin section can also be seen in gigapix
 
 ## Video Resources.
 
-[Fossils Found in Meteorites Since 1961. Richard B. Hoover is interviewed by Brian Cory Dobbs.](https://www.youtube.com/watch?v=PAUvDlaTvN8)
+[Fossils found in Meteorites since 1961. --- Richard B. Hoover is interviewed by Brian Cory Dobbs.](https://www.youtube.com/watch?v=PAUvDlaTvN8)
 
-[Microfossils and Biomolecules in Meteorites. Open Readings 2018 presentation with slides by Richard B. Hoover](https://www.youtube.com/watch?v=nCZDqOrkXb8)
+[Microfossils and Biomolecules in Meteorites. --- Open Readings 2018 presentation with slides by Richard B. Hoover](https://www.youtube.com/watch?v=nCZDqOrkXb8)
