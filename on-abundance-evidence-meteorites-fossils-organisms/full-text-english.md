@@ -2247,7 +2247,7 @@ As can be seen in [this annotated version](https://flic.kr/p/2oFDYmE) of the cro
 
 [Link to the Flickr Album for the Calama 005 Meteorite Thin Section Images.](https://flic.kr/s/aHskPf3qdY)
 
-Higher magnification view of a highly structured inclusion with clear intricate details that appears to be a fossil. See the structure slightly to the left and above center in this [thin section image from Calama 005](https://flic.kr/p/2aXLh4u).
+Higher magnification view of a highly structured inclusion with clear intricate details that appears to be a fossil, look at the reddish-pink structure slightly to the left and above center in this [cross polarized thin section image from Calama 005](https://flic.kr/p/2aXLh4u).
 
 ---
 
@@ -2381,6 +2381,6 @@ A cross-polarized light version of this thin section can also be seen in gigapix
 
 ## Video Resources.
 
-[Fossils found in Meteorites since 1961. --- Richard B. Hoover is interviewed by Brian Cory Dobbs.](https://www.youtube.com/watch?v=PAUvDlaTvN8)
-
 [Microfossils and Biomolecules in Meteorites. --- Open Readings 2018 presentation with slides by Richard B. Hoover](https://www.youtube.com/watch?v=nCZDqOrkXb8)
+
+[Fossils found in Meteorites since 1961. --- Richard B. Hoover is interviewed by Brian Cory Dobbs.](https://www.youtube.com/watch?v=PAUvDlaTvN8)
