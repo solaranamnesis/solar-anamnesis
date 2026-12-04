@@ -4,7 +4,7 @@
 
 ---
 
-### The text of this paper is released under CC Attribution-NonCommercial-ShareAlike 4.0 International.
+### The text of this paper is released under CC Attribution-NonCommercial-NoDerivatives 4.0 International.
 
 ### Solar Anamnesis images are released under CC Attribution-NonCommercial-NoDerivatives 4.0 International.
 
