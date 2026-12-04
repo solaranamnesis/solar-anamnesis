@@ -2247,6 +2247,8 @@ As can be seen in [this annotated version](https://flic.kr/p/2oFDYmE) of the cro
 
 [Link to the Flickr Album for the Calama 005 Meteorite Thin Section Images.](https://flic.kr/s/aHskPf3qdY)
 
+Higher magnification view of a highly structured inclusion with clear intricate details that appears to be a fossil. See the structure slightly to the left and above center in this [thin section image from Calama 005](https://flic.kr/p/2aXLh4u).
+
 ---
 
 # Appendix.
