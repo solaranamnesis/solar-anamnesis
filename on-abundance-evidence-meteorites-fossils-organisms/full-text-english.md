@@ -267,7 +267,7 @@
       - [The Line of Development, 1803-2020.](#the-line-of-development-1803-2020)
       - [What the cumulative Record establishes.](#what-the-cumulative-record-establishes)
       - [The Remaining Question.](#the-remaining-question)
-- [The Additional Evidence.](#annotated-microphotographs-and-illustrations)
+- [The Additional Evidence.](#the-additional-evidence)
   - [Structure A.](#structure-a)
   - [Structure B.](#structure-b)
   - [Structure C.](#structure-c)
