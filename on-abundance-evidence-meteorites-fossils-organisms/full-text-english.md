@@ -1830,9 +1830,9 @@ If the _Nature_ note of 1965 is the modern controversy's third act compressed to
 
 ##### The Program: The Modern Controversy Consolidated.
 
-The memoir announces its program in a single abstract, which deserves quotation in full:
+The memoir announces its program in a single abstract, which deserves inclusion in full.
 
-    "Abstract: Differential chemical treatments of the Alais and Orgueil carbonaceous chondrites yielded 26 different microfossils, most of them apparently new to science. Two new genera are proposed, _Staplinites_ and _Clausites_. Three new species are proposed: _Staplinites tetragonalis_, _Clausites claviformis_ and _Ellipsoidella palikiana_. The Orgueil and Alais meteorites, and a high temperature chondrite (the Bruderheim), used as a control, contained only a few (5) possible terrestrial contaminants."
+Abstract: "Differential chemical treatments of the Alais and Orgueil carbonaceous chondrites yielded 26 different microfossils, most of them apparently new to science. Two new genera are proposed, _Staplinites_ and _Clausites_. Three new species are proposed: _Staplinites tetragonalis_, _Clausites claviformis_ and _Ellipsoidella palikiana_. The Orgueil and Alais meteorites, and a high temperature chondrite (the Bruderheim), used as a control, contained only a few (5) possible terrestrial contaminants."
 
 Each clause of this abstract carries weight for our series. The treatments are _differential_ --- deliberately varied between HF, HCl, and Schulze oxidation --- so that the residue is not the artefact of any single reagent. The yield is taxonomically framed: twenty-six microfossils, most _new to science_, which is the paleontologist's way of saying that the forms are not assignable to any known terrestrial assemblage --- the same point Staplin made with "does not compare with any of Cambrian to Recent age," here converted into formal nomenclature. And the control is named at the head of the paper, before a single form is described, so that the null hypothesis is built into the design rather than left to the critics to construct.
 
