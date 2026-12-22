@@ -2213,6 +2213,8 @@ Highly diverse set of inclusions, some appear to be coral-like and have transver
 
 [Link to the Flickr Album for the Julesburg Meteorite Thin Section Images.](https://flic.kr/s/aHsmGQDviP)
 
+Highly diverse set of inclusions. The single thin section presented is small however it was captured in high zoom using focus stacking. It can be seen that most features are distinct, and it appears as if all these debris were cemented together with every crook and cranny mashed together, perhaps in an initially liquid or semi-liquid state. Coloration of the visible light thin section shows a diversity of gray shades, in places stained with a yellowish-brown color; also can be seen are small patches of dark material. There are two patches of an interesting reddish-brown color. In cross polarized light, the thin section shows a mixture colors and extinctions, not too different from Knyahinya. The general appearance resembles Knyahinya, both being fossiliferous debris, however Knyahinya seems to contain individual forms which have survived mechanical destruction of the individual fossils; in other words, the fossils in Julesberg appear more mechanically destroyed, perhaps though weathering or other destructive processes.
+
 ## Saratov.
 
 [Link to the Flickr Album for the Saratov Meteorite Thin Section Images.](https://flic.kr/s/aHskQsA5Jn)
