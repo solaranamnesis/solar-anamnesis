@@ -2237,7 +2237,7 @@ The features observed in the thin section of the Moorabie meteorite are amazingl
 
 [Link to Image of Northwest Africa 7302 Thin Section on Flickr.](https://flic.kr/p/2hWGYQd)
 
-Compare entire matrix and inclusions with [Figure 7](https://archive.org/details/guidetofossilinv00brit/page/28/mode/1up) from "A Guide to the Fossil Invertebrate Animals in the Department of Geology and Palaeontology in the British Museum of Natural History" entitled "Radiolarian rock from the Lower Culm at Carzantic Quarry, near Launceston, Cornwall."
+Many radiolarians could be said to resemble impact spherules on a quick glance, however the comparison is superficial. Just compare the entire matrix and inclusions of Northwest Africa 7302 with [Figure 7](https://archive.org/details/guidetofossilinv00brit/page/28/mode/1up) from "A Guide to the Fossil Invertebrate Animals in the Department of Geology and Palaeontology in the British Museum of Natural History" entitled "Radiolarian rock from the Lower Culm at Carzantic Quarry, near Launceston, Cornwall." After this comparison the evidence should be clear: these are organisms, in this case possibly radiolarians.
 
 ## Northwest Africa 12692.
 
