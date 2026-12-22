@@ -2231,7 +2231,7 @@ Highly diverse set of inclusions, with a wide range of potential fossils. The de
 
 [Link to the Flickr Album for the Moorabie Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8AXm)
 
-Compare the inclusions with Table 2 from _Über einige Bryozoen aus dem deutschen Unteroligozän_ (On Some Bryozoans from the German Lower Oligocene) by August Emanuel von Reuss.
+The features observed in the thin section of the Moorabie meteorite are amazingly similar to the Korra Korrabes features, with most of the same descriptions applying. The main difference observed is larger and more well persevered fossils, i.e. less fragmented debris with remarkable inclusions showing intricate internal structures. Here one can clearly observe the striking difference between nearly perfectly circular inclusions and the non-circular inclusions, and helps to show how most inclusions are non-circular.
 
 ## Northwest Africa 7302.
 
