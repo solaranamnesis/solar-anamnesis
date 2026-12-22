@@ -2207,7 +2207,7 @@ Single specimen found in the Northwest Africa 11344 Meteorite thin section. It a
 
 [Link to the Flickr Album for the Knyahinya Meteorite Thin Section Images.](https://flic.kr/s/aHBqjzz9zB)
 
-Highly diverse set of inclusions, some appear to be coral-like and have transverse partitions. In a single thin section most features are distinct, and it appears as if all these debris were cemented together with every crook and cranny mashed together, perhaps in an initially liquid or semi-liquid state. Coloration of the visible light thin section shows a diversity of gray shades, in places stained with a yellowish-brown color; also can be seen are small patches of dark material. Cross polarized light thin section shows a mixture colors and extinctions; larger inclusions show curious dark brownish-yellow interspersed with lighter gray, quite dim, but distinct from the other inclusions. Cross polarized light reveals the individual fossils, all densely packed against each other in the matrix.
+Highly diverse set of inclusions, some appear to be coral-like and have transverse partitions. In a single thin section most features are distinct, and it appears as if all these debris were cemented together with every crook and cranny mashed together, perhaps in an initially liquid or semi-liquid state. Fossils are well persevered. Coloration of the visible light thin section shows a diversity of gray shades, in places stained with a yellowish-brown color; also can be seen are small patches of dark material. Cross polarized light thin section shows a mixture colors and extinctions; larger inclusions show curious dark brownish-yellow interspersed with lighter gray, quite dim, but distinct from the other inclusions. Cross polarized light reveals the individual fossils, all densely packed against each other in the matrix.
 
 ## Julesberg.
 
@@ -2218,6 +2218,8 @@ Highly diverse set of inclusions. The single thin section presented is small how
 ## Saratov.
 
 [Link to the Flickr Album for the Saratov Meteorite Thin Section Images.](https://flic.kr/s/aHskQsA5Jn)
+
+Highly diverse set of inclusions, with a wide range of potential fossils. Of all the meteorites presented, thin sections of Saratov appear the most fossiliferous. Fossils are well persevered. It appears as if all these inclusions are either the parts of organisms, their seeds or spores, or tiny whole individuals. It all appears as if it were cemented together perhaps in an initially liquid or semi-liquid state. Coloration of the visible light thin section shows a diversity of gray shades, in places stained with a yellowish-brown color; also can be seen are small patches of dark material, mostly as membranous layers covering individual fossils, as if they were coated with the material before final placement and fossilization. Cross polarized light reveals the individual fossils, all densely packed against each other in the matrix.
 
 ## Korra Korrabes.
 
