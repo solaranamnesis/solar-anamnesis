@@ -276,6 +276,18 @@
   - [Structure F.](#structure-f)
   - [Structure G.](#structure-g)
   - [Structure H.](#structure-h)
+- [Carbonaceous Meteorites and their Fossils.](#carbonaceous-meteorites-and-their-fossils)
+    - [Kainsaz.](#kainsaz)
+    - [Moss.](#moss)
+    - [Murchison.](#murchison)
+    - [Allende.](#allende)
+    - [Northwest Africa 6445](#northwest-africa-6445)
+    - [Northwest Africa 8345.](#northwest-africa-8345)
+    - [Calama 005.](#calama-005)
+    - [Dar al Gani 1040.](#dar-al-gani-1040)
+    - [Northwest Africa 2224.](#northwest-africa-2224)
+    - [Northwest Africa 3118.](#northwest-africa-3118)
+    - [Northwest Africa 5930.](#northwest-africa-5930)
 - [Non-Carbonaceous Meteorites and their Fossils.](#non-carbonaceous-meteorites-and-their-fossils)
   - [Knyahinya.](#knyahinya)
   - [Julesberg.](#julesberg)
@@ -292,18 +304,6 @@
   - [Northwest Africa 7171.](#northwest-africa-7171)
   - [Northwest Africa 8773.](#northwest-africa-8773)
   - [Northwest Africa 4723.](#northwest-africa-4723)
-- [Carbonaceous Meteorites and their Fossils.](#carbonaceous-meteorites-and-their-fossils)
-    - [Kainsaz.](#kainsaz)
-    - [Moss.](#moss)
-    - [Murchison.](#murchison)
-    - [Allende.](#allende)
-    - [Northwest Africa 6445](#northwest-africa-6445)
-    - [Northwest Africa 8345.](#northwest-africa-8345)
-    - [Calama 005.](#calama-005)
-    - [Dar al Gani 1040.](#dar-al-gani-1040)
-    - [Northwest Africa 2224.](#northwest-africa-2224)
-    - [Northwest Africa 3118.](#northwest-africa-3118)
-    - [Northwest Africa 5930.](#northwest-africa-5930)
 - [Appendix.](#appendix)
   - [Additional scanned Meteorite Thin-Sections.](#additional-scanned-meteorite-thin-sections)
     - [Aba Panu.](#aba-panu)
@@ -2201,6 +2201,56 @@ Single specimen found in the Northwest Africa 11344 Meteorite thin section. It a
 
 ---
 
+# Carbonaceous Meteorites and their Fossils.
+
+## Kainsaz.
+
+[Link to the Flickr Album for the Kainsaz Meteorite Thin Section Images.](https://flic.kr/s/aHsmoJo3Gw)
+
+## Moss.
+
+[Link to the Flickr Album for the Moss Meteorite Thin Section Images.](https://flic.kr/s/aHsmvzoMX8)
+
+## Murchison.
+
+[Link to the Flickr Album for the Murchison Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8CTG)
+
+## Allende.
+
+[Link to the Flickr Album for the Allende Meteorite.](https://flic.kr/s/aHsmENsqo9)
+
+## Northwest Africa 6445
+
+[Link to the Flickr Album for the Northwest Africa 6445 Meteorite Thin Section Images.](https://flic.kr/s/aHskL7RFi4)
+
+## Northwest Africa 8345.
+
+[Link to the Flickr Album for the Northwest Africa 8345 Meteorite Thin Section Images.](https://flic.kr/s/aHsmzvY66B)
+
+## Calama 005.
+
+[Link to the Flickr Album for the Calama 005 Meteorite Thin Section Images.](https://flic.kr/s/aHskPf3qdY)
+
+Higher magnification view of a highly structured inclusion with clear intricate details that appears to be a fossil, look at the reddish-pink structure slightly to the left and above center in this [cross polarized thin section image from Calama 005](https://flic.kr/p/2aXLh4u).
+
+## Dar al Gani 1040.
+
+[Link to the Flickr Album for the Dar al Gani Meteorite Thin Section Images.](https://flic.kr/s/aHsmECrGNj)
+
+## Northwest Africa 2224.
+
+[Link to the Flickr Album for the Northwest Africa 2224 Meteorite Thin Section Images.](https://flic.kr/s/aHsmwReNDn)
+
+## Northwest Africa 3118.
+
+[Link to the Flickr Album for the Northwest Africa 3118 Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8KQk)
+
+## Northwest Africa 5930.
+
+[Link to the Flickr Album for the Northwest Africa 5930 Meteorite Thin Section Images.](https://flic.kr/s/aHsmJQ8u7A)
+
+---
+
 # Non-Carbonaceous Meteorites and their Fossils.
 
 ## Knyahinya.
@@ -2292,56 +2342,6 @@ Also similar to the Korra Korrabes and Moorabie thin sections, with the addition
 [Link to the Flickr Album for the Northwest Africa 4723 Meteorite Thin Section Images.](https://flic.kr/s/aHsmGQZ2Qt)
 
 This thin section of Northwest Africa 4723, is similar to Korra Korrabes in description. Observed to be present are some fossils that appear to be complete mixed with the fragments of others. In the top left of the [Northwest Africa 4723 Meteorite Thin Section Gigapixel Image](https://flic.kr/p/2kqrW5j) there is a special example of a circular specimen that has a most remarkable layout; in the cross polarized image you can see it colored light greenish-blue, with the black mineral showing connections and structures. Other interesting inclusions can be seen and the observations seem to suggest the remains of various organisms, cemented together.
-
----
-
-# Carbonaceous Meteorites and their Fossils.
-
-## Kainsaz.
-
-[Link to the Flickr Album for the Kainsaz Meteorite Thin Section Images.](https://flic.kr/s/aHsmoJo3Gw)
-
-## Moss.
-
-[Link to the Flickr Album for the Moss Meteorite Thin Section Images.](https://flic.kr/s/aHsmvzoMX8)
-
-## Murchison.
-
-[Link to the Flickr Album for the Murchison Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8CTG)
-
-## Allende.
-
-[Link to the Flickr Album for the Allende Meteorite.](https://flic.kr/s/aHsmENsqo9)
-
-## Northwest Africa 6445
-
-[Link to the Flickr Album for the Northwest Africa 6445 Meteorite Thin Section Images.](https://flic.kr/s/aHskL7RFi4)
-
-## Northwest Africa 8345.
-
-[Link to the Flickr Album for the Northwest Africa 8345 Meteorite Thin Section Images.](https://flic.kr/s/aHsmzvY66B)
-
-## Calama 005.
-
-[Link to the Flickr Album for the Calama 005 Meteorite Thin Section Images.](https://flic.kr/s/aHskPf3qdY)
-
-Higher magnification view of a highly structured inclusion with clear intricate details that appears to be a fossil, look at the reddish-pink structure slightly to the left and above center in this [cross polarized thin section image from Calama 005](https://flic.kr/p/2aXLh4u).
-
-## Dar al Gani 1040.
-
-[Link to the Flickr Album for the Dar al Gani Meteorite Thin Section Images.](https://flic.kr/s/aHsmECrGNj)
-
-## Northwest Africa 2224.
-
-[Link to the Flickr Album for the Northwest Africa 2224 Meteorite Thin Section Images.](https://flic.kr/s/aHsmwReNDn)
-
-## Northwest Africa 3118.
-
-[Link to the Flickr Album for the Northwest Africa 3118 Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8KQk)
-
-## Northwest Africa 5930.
-
-[Link to the Flickr Album for the Northwest Africa 5930 Meteorite Thin Section Images.](https://flic.kr/s/aHsmJQ8u7A)
 
 ---
 
