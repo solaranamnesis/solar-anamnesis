@@ -2273,10 +2273,6 @@ This meteorite thin section of Northwest Africa 11344 resembles Korra Korrabes a
 
 [Link to the Flickr Album for the Northwest Africa 10669 Meteorite Thin Section Images.](https://flic.kr/s/aHsmvNmFsa)
 
-## Northwest Africa 5930.
-
-[Link to the Flickr Album for the Northwest Africa 5930 Meteorite Thin Section Images.](https://flic.kr/s/aHsmJQ8u7A)
-
 ## Northwest Africa 7171.
 
 [Link to the Flickr Album for the Northwest Africa 7171 Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8CRN)
@@ -2334,6 +2330,10 @@ Higher magnification view of a highly structured inclusion with clear intricate 
 ## Allende.
 
 [Link to the Flickr Album for the Allende Meteorite.](https://flic.kr/s/aHsmENsqo9)
+
+## Northwest Africa 5930.
+
+[Link to the Flickr Album for the Northwest Africa 5930 Meteorite Thin Section Images.](https://flic.kr/s/aHsmJQ8u7A)
 
 ---
 
