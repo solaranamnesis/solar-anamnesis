@@ -276,7 +276,7 @@
   - [Structure F.](#structure-f)
   - [Structure G.](#structure-g)
   - [Structure H.](#structure-h)
-- [Silicified Meteorites and their Fossils.](#silicified-meteorites-and-their-fossils)
+- [Non-Carbonaceous Meteorites and their Fossils.](#non-carbonaceous-meteorites-and-their-fossils)
   - [Knyahinya.](#knyahinya)
   - [Julesberg.](#julesberg)
   - [Saratov.](#saratov)
@@ -2201,7 +2201,7 @@ Single specimen found in the Northwest Africa 11344 Meteorite thin section. It a
 
 ---
 
-# Silicified Meteorites and their Fossils.
+# Non-Carbonaceous Meteorites and their Fossils.
 
 ## Knyahinya.
 
