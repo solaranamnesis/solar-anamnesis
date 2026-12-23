@@ -2279,11 +2279,13 @@ Thin sections of Northwest Africa 10669 are unique in their amazing density of i
 
 [Link to the Flickr Album for the Northwest Africa 7171 Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8CRN)
 
-The Northwest Africa 7171 meteorite, in thin section, appears similar to Northwest Africa 11344, Korra Korrabes, and Moorabie. However, in Northwest Africa 7171 the inclusions have a large range of sizes and more white olivine in visible light. Most inclusions are the same brownish-yellow coloration mixed with shades of gray within, organized into various structures. The same forms that are seen in Northwest Africa 11344, Korra Korrabes, and Moorabie are seen here.
+The Northwest Africa 7171 meteorite, in thin section, appears similar to Northwest Africa 11344, Korra Korrabes, and Moorabie. However, in Northwest Africa 7171 the inclusions have a wider range of sizes and more white olivine in visible light. Most inclusions are the same brownish-yellow coloration mixed with shades of gray within, organized into various structures. The same forms that are seen in Northwest Africa 11344, Korra Korrabes, and Moorabie are seen here.
 
 ## Northwest Africa 8773.
 
 [Link to the Flickr Album for the Northwest Africa 8773 Meteorite Thin Section Images.](https://flic.kr/s/aHsmGQWieE)
+
+Also similar to the Korra Korrabes and Moorabie thin sections, with the additional observation of some incredible specimens with remarkable preservation. The inclusion represented by Structure G represents one of most revealing finds in all the thin sections observed up to this day. This fossilized specimen has clear web-like appendages, resembling psuedomorphs extending from an organized structure. Its interior is full of intricate structures as mentioned in the section on Structure G. Other inclusions in this thin section show superb preservation and fine structures, see [NWA 8773 Meteorite Thin Section Image 9](https://flic.kr/p/2kUN5fm) and [Image 10](https://flic.kr/p/2kUSDQG). The cross polarized image reveals the individual specimens and their surrounding matrix.
 
 ## Northwest Africa 4723.
 
