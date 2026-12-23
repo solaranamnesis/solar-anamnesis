@@ -2149,49 +2149,53 @@ What remains open is **how the structures are to be read**, not whether they and
 
 This section differs fundamentally from the preceding witnesses: it represents contemporary direct documentation using modern technology and focus stacking software. The evidence presented by the author Solar Anamnesis. Where Hahn (1880) and Weinland (1882) claimed observation without modern imaging capacity, these annotations derive from thin section microscopy with cross-polarized light analysis and digital documentation. The methodological advance is substantial, though the fundamental interpretive challenge remains identical to their era: distinguishing biogenic morphology from abiogenic crystal habit.
 
-## Structure A.
+The first part of this section presents some newly discovered individual specimens of fossilized organisms found in various meteorites. The second part describes some thin sections of carbonaceous meteorites. And the third section describes thin sections of non-carbonaceous meteorites.
+
+## On some newly discovered Structures that are possibly Fossil Specimens.
+
+### Structure A.
 
 https://flic.kr/s/aHsmGQBSBE
 
 In thin section the outer profile rim is nearly circular, with small mulberry like, characteristic protuberances extending out into the matrix. Bilateral symmetry is exhibited overall, especially in the interior. Most thin section occurrences show a transparent olivine interior with a dark, blackish-brown or grey colored secondary mineral organized in a highly peculiar manner, showing structure. A singular dark ellipsoid patch that is difficult to detail in visible light due to its dark color, is typically located exactly at the boundary of the outer circular rim and the interior, the organized secondary mineral; it appears to be some kind of rooting point or even to be like the siphon or pump that might ingest food from the external environment and circulate this food through its interior. The entire interior structure of the secondary mineral is always structurally aligned with respect to this tiny dark patch. Close up inspection of the interior, maze-like structure, on zoom reveals countless [organized transverse structures](https://flic.kr/p/2pxtymZ) inside this central inner circular structure; these transverse structures appear _only_ in this region: in the outer ring they do not show! Critically, all interior transverse structures align radially with respect to this patch, suggesting **developmental organization rather than random crystallization**. In some cases, there are exceedingly long channels that traverse large sections of the entire central circular region. Cross polarized light reveals extensive interior regions that extinguish uniformly, indicating optical continuity across the region. This uniformity argues against polycrystalline aggregation and suggests either: _(a)_ mineral replacement of organic tissue that preserved its form, or _(b)_ a single-crystal replacement event with uniform orientation. Optical continuity _alone_ does not distinguish these from an abiotic single crystal with skeletal or radial growth. <!-- EDITOR: molecular chirality cannot be inferred from extinction in thin section, so that inference was removed. --> A close zoom reveals a dense maze of what appears to be the interior, sometime filled with tiny shapes that appear similar to sponge larva. Nearly perfect preservation of the fine structures in thin section slides: Allende, Northwest Africa 5930, Northwest Africa 2224 Meteorites. Considering the terrestrial sponge, Porifera, and its niche and habitus, I would consider it as possibly a similar type species occupying a similar niche and mode of living; particularly deep-water lithistid sponges showing internal canal systems.
 
-## Structure B.
+### Structure B.
 
 https://flic.kr/s/aHsmJ1mjBw
 
 Structure is circular in thin section. Circular outer rim is nearly smooth. Large outer ring which encircles a smaller central circular region is common, although sometimes the outer ring is the same size as that in Structure A. The interior maze-like region lacks the same dark-brown colored patch as in Structure A. [Transverse structures](https://flic.kr/p/2pxtymZ) are also observed clearly in the interior maze-like structure only, just like in Structure A they are not present in the outer ring. Although in Structure B there are **large connecting fibers** that run exactly perpendicular to the outer rim and connect the outer rim to the inner circular region. On close zoom of one found in the Northwest Africa 2892 Meteorite Thin Section Album, labelled Northwest Africa 2892 Image 2, clear spicules are observed in the interior circular maze-like region of the secondary non-olivine mineral. Other large dark black or brown colored patches can be seen which seem to be other structures or food particles circulating at the time of preservation; dark patches may represent ingested material or symbiotic associations preserved _in situ_. Excellent preservation can be seen in Dar al Gani 1040, Northwest Africa 5930, Selma, Northwest Africa 2224, Saratov Meteorites. I would consider it as possibly some kind of species with analogous terrestrial forms like some Foraminifera, or perhaps some kinds of Polycistines. Foraminifera (testate protists) or Polycistina (radiolarians) --- both show chambered architectures with spicule formation.
 
-## Structure C.
+### Structure C.
 
 https://flic.kr/s/aHsmNZyt6w
 
 This structure is highly noticeable in thin sections and occurs in the Saratov, Knyahinya, and Borkut Meteorites. The outer profile is not circular despite their being, in the interior one or more circular rings. In fact these circular rings are nested inside each other in a peculiar pattern. It seems almost like growth patterns but difficult to say definitively; perhaps they could also be the internal structure. The appearance is highly reminiscent of a living organism, and my analogous relations are more speculative for this ones: perhaps a single cell like organism that produces these shapes, like Foraminifera or Radiolaria but quite different from terrestrial ones. Departures from circular geometry suggest either: _(a)_ a different biological category, or _(b)_ oblique sectioning of three-dimensional forms. The nested ring pattern resembles growth increments in terrestrial organisms
 
-## Structure D.
+### Structure D.
 
 https://flic.kr/s/aHsmRWZ6Fm
 
 Circular structures which have intricate mesh-like interiors with various structures of secondary minerals arranged in particular parts of the interior; dark iron patches in organized patterns mostly along the outer rim. The mesh architecture recalls colonial organisms, while the iron-rich patches display non-random positioning along the rim --- suggesting possible metabolic concentration or structural reinforcement. Difficult to say whether this is the entire organism or if it is a part of an organism, perhaps these align with the miniature corals identified by Weinland. Occur in the Saratov, Santa Vitoria do Palmar, Clarendon, Northwest Africa 2097, Northwest Africa 4910, Northwest Africa 4126, Northwest Africa 2892 Meteorites.
 
-## Structure E.
+### Structure E.
 
 https://flic.kr/s/aHsmSjWMBi
 
 This structure is identified from Hahn's Table 1: Figure 4 from the Knyahinya Meteorite, which was classed under the corals. This represents the **strongest visual continuity with 19th-century claims** --- same coloration, similar morphology. In visible light in thin sections, the interior structure has a strikingly smalt blue color, as mentioned by Hahn and Weinland. The outer structure is a light brown; it has fine structural details. Not circular, elliptical in overall shape with irregular profile in thin section. The smalt blue interior is criss-crossed by very fine and long extensions which appear to be like tubes, all aligned with each other. These sometimes curve smoothly and even cases where they curve 90 to 180 degrees. The 90-180 degree curvature of extensions **argues against simple crystal growth**, which typically follows lattice-determined angles. This appears nearly identical to the coral cross section presented by Vogt as the example of coral cross sections. See Vogt's Figure 1, the overall profile is almost a perfect match! Section _c_ in Vogt's Figure 1 corresponds with the smalt blue colored region in the one displayed in the Northwest Africa 2892 Meteorite thin section. Based on this, I would also agree with this classification for now, placing it in a category of organisms similar to terrestrial corals. See the specimen in the Northwest Africa 2892 Meteorite Album.
 
-## Structure F.
+### Structure F.
 
 https://flic.kr/s/aHsmWVLJ5T
 
 Small circular inclusions in thin sections of numerous meteorites, including carbonaceous meteorites. These resemble the countless spherical forms of Foraminifera. In cross polarized light their interior is revealed to be highly segmented in a spoke like radial pattern; as if each section is a chamber. Radial spoke-like segmentation in cross-polarized light implies **chambered construction** --- reminiscent of foraminiferal tests or embryonic stages. An alternative could also be seeds or other parts of larger organisms. Difficult to classify their exact role and niche, without more extensive sampling. Perhaps similar to terrestrial benthic Foraminifera. These do not resemble the impact spherules found in the thin sections of [Lunar Meteorites](https://flic.kr/s/aHsmJKKAgh) like Northwest Africa 10203 and Northwest Africa 5000.
 
-## Structure G.
+### Structure G.
 
 https://flic.kr/p/2mFYo3w
 
 An excellent preserved specimen found only in the Northwest Africa 8773 Meteorite Thin Section - Images 11, 12, 13 Annotated. In thin section perfect spherical profile but with a clear arc shaped appendage attached and highly structured interior. Attached appendages have long strands or threads extending far beyond the spherical profile. One is reminded of pseudopods and in particular, the pseudopods of _Globigerina_ or other Foraminifera. See the annotated image for all the fine structure of the interior and the pseudopods. The arc-shaped appendage with extending filaments represents **the most complex morphology documented**. Pseudopodial projections are distinctive to certain protists (_Globigerina_, other foraminifera). Perfect spherical preservation alongside delicate extensions argues for rapid permineralization.
 
-## Structure H.
+### Structure H.
 
 https://flic.kr/p/2hdewhL
 
@@ -2201,143 +2205,143 @@ Single specimen found in the Northwest Africa 11344 Meteorite thin section. It a
 
 ---
 
-# Carbonaceous Meteorites and their Fossils.
+## Carbonaceous Meteorites and their Fossils.
 
-## Kainsaz.
+### Kainsaz.
 
 [Link to the Flickr Album for the Kainsaz Meteorite Thin Section Images.](https://flic.kr/s/aHsmoJo3Gw)
 
-## Moss.
+### Moss.
 
 [Link to the Flickr Album for the Moss Meteorite Thin Section Images.](https://flic.kr/s/aHsmvzoMX8)
 
-## Murchison.
+### Murchison.
 
 [Link to the Flickr Album for the Murchison Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8CTG)
 
-## Allende.
+### Allende.
 
 [Link to the Flickr Album for the Allende Meteorite.](https://flic.kr/s/aHsmENsqo9)
 
-## Northwest Africa 6445
+### Northwest Africa 6445
 
 [Link to the Flickr Album for the Northwest Africa 6445 Meteorite Thin Section Images.](https://flic.kr/s/aHskL7RFi4)
 
-## Northwest Africa 8345.
+### Northwest Africa 8345.
 
 [Link to the Flickr Album for the Northwest Africa 8345 Meteorite Thin Section Images.](https://flic.kr/s/aHsmzvY66B)
 
-## Calama 005.
+### Calama 005.
 
 [Link to the Flickr Album for the Calama 005 Meteorite Thin Section Images.](https://flic.kr/s/aHskPf3qdY)
 
 Higher magnification view of a highly structured inclusion with clear intricate details that appears to be a fossil, look at the reddish-pink structure slightly to the left and above center in this [cross polarized thin section image from Calama 005](https://flic.kr/p/2aXLh4u).
 
-## Dar al Gani 1040.
+### Dar al Gani 1040.
 
 [Link to the Flickr Album for the Dar al Gani Meteorite Thin Section Images.](https://flic.kr/s/aHsmECrGNj)
 
-## Northwest Africa 2224.
+### Northwest Africa 2224.
 
 [Link to the Flickr Album for the Northwest Africa 2224 Meteorite Thin Section Images.](https://flic.kr/s/aHsmwReNDn)
 
-## Northwest Africa 3118.
+### Northwest Africa 3118.
 
 [Link to the Flickr Album for the Northwest Africa 3118 Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8KQk)
 
-## Northwest Africa 5930.
+### Northwest Africa 5930.
 
 [Link to the Flickr Album for the Northwest Africa 5930 Meteorite Thin Section Images.](https://flic.kr/s/aHsmJQ8u7A)
 
 ---
 
-# Non-Carbonaceous Meteorites and their Fossils.
+## Non-Carbonaceous Meteorites and their Fossils.
 
-## Knyahinya.
+### Knyahinya.
 
 [Link to the Flickr Album for the Knyahinya Meteorite Thin Section Images.](https://flic.kr/s/aHBqjzz9zB)
 
 Highly diverse set of inclusions, some appear to be coral-like and have transverse partitions. In a single thin section most features are distinct, and it appears as if all these debris were cemented together with every crook and cranny mashed together, perhaps in an initially liquid or semi-liquid state. Fossils are well persevered. Coloration of the visible light thin section shows a diversity of gray shades, in places stained with a yellowish-brown color; also can be seen are small patches of dark material. Cross polarized light thin section shows a mixture colors and extinctions; larger inclusions show curious dark brownish-yellow interspersed with lighter gray, quite dim, but distinct from the other inclusions. Cross polarized light reveals the individual fossils, all densely packed against each other in the matrix.
 
-## Julesberg.
+### Julesberg.
 
 [Link to the Flickr Album for the Julesburg Meteorite Thin Section Images.](https://flic.kr/s/aHsmGQDviP)
 
 Highly diverse set of inclusions. The single thin section presented is small however it was captured in high zoom using focus stacking. It can be seen that most features are distinct, and it appears as if all these debris were cemented together with every crook and cranny mashed together, perhaps in an initially liquid or semi-liquid state. Coloration of the visible light thin section primarily shows a diversity of gray shades, in places stained with a yellowish-brown color; also can be seen are small patches of dark material. There are two patches of an interesting reddish-brown color. In cross polarized light, the thin section shows a mixture colors and extinctions, not too different from Knyahinya. The general appearance resembles Knyahinya, both being fossiliferous debris, however Knyahinya seems to contain individual forms which have survived mechanical destruction of the individual fossils; in other words, the fossils in Julesberg appear more mechanically destroyed, perhaps though weathering or other destructive processes.
 
-## Saratov.
+### Saratov.
 
 [Link to the Flickr Album for the Saratov Meteorite Thin Section Images.](https://flic.kr/s/aHskQsA5Jn)
 
 Highly diverse set of inclusions, with a wide range of potential fossils. Of all the meteorites presented, thin sections of Saratov appear the most fossiliferous. Fossils are well persevered. It appears as if all these inclusions are either the parts of organisms, their seeds or spores, or tiny whole individuals. It all appears as if it were cemented together perhaps in an initially liquid or semi-liquid state. Coloration of the visible light thin section shows a diversity of gray shades, in places stained with a yellowish-brown color; also can be seen are small patches of dark material, mostly as membranous layers covering individual fossils, as if they were coated with the material before final placement and fossilization. Cross polarized light reveals the individual fossils, all densely packed against each other in the matrix.
 
-## Korra Korrabes.
+### Korra Korrabes.
 
 [Link to the Flickr Album for the Korra Korrabes Meteorite Thin Section Images.](https://flic.kr/s/aHskQeeB9a)
 
 Highly diverse set of inclusions, with a wide range of potential fossils. The density and compaction of the debris resembles the above mentioned thin sections: Knyahinya, Julesburg, and Saratov, but with the overall color being more brownish-yellow rather than the gray shades which predominate in the former ones. The exact habitus of the inclusions are also unique, with some overlap in some of the forms; the most notable is what appear to be Bryozoen like cross sections. Compare the inclusions with Table 2 from _Über einige Bryozoen aus dem deutschen Unteroligozän_ (On Some Bryozoans from the German Lower Oligocene) by August Emanuel von Reuss. Numerous inclusions that have a characteristic, polygonal profile in thin section, with euhedral olivine phenocrysts; these are found frequently in this meteorite and others; resemblance to marine terrestrial benthic organisms, like Porifera or Bryozoa. Other larger inclusions with internal structures are observed frequently. Very interesting inclusion that is highly structured can be seen in this high magnification focus stacked image: [Korra Korrabes Meteorite Thin Section Images 5, 6, 7, 8, and 9](https://flic.kr/p/24Q1jx8).
 
-## Moorabie.
+### Moorabie.
 
 [Link to the Flickr Album for the Moorabie Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8AXm)
 
 The features observed in the thin section of the Moorabie meteorite are amazingly similar to the Korra Korrabes features, with most of the same descriptions applying. The main difference observed is larger and more well persevered fossils, i.e. less fragmented debris with remarkable inclusions showing intricate internal structures. Here one can clearly observe the striking difference between nearly circular inclusions and the non-circular inclusions, and helps to show how most inclusions are non-circular; this is noteworthy because according the other theories, chondrules are organized based on structure (exactly my point!) but in most chondrites these _perfect model forms_ are the exception: why would such a diversity of inclusions exist in such a small volume of rock, circular next to non-circular, and with such intricate structures. This meteorite is fossiliferous and its chondrules, as are all chondrules, are mistaken for various types of fossils. Impact spherules are known and well studied and can be clearly seen in lunar meteorites; the spherules in this meteorite do not resemble such impact spherules, and this is why the chondrites have always been distinct from terrestrial rocks with impact spherules.
 
-## Northwest Africa 7302.
+### Northwest Africa 7302.
 
 [Link to Image of Northwest Africa 7302 Thin Section on Flickr.](https://flic.kr/p/2hWGYQd)
 
 Many radiolarians could be said to resemble impact spherules after a quick glance, however, the comparison is superficial. See this example of radiolarian chert as given in Kirkpatrick's _Nummulosphere Part 3_, [Plate 22: Figure A --- Section of Radiolarian Chert](https://cdn.solaranamnesis.com/RandolphKirkpatrick/Nummulosphere-Part3/Plate22-FigureA.png). And compare the entire matrix and inclusions of Northwest Africa 7302 with [Figure 7](https://archive.org/details/guidetofossilinv00brit/page/28/mode/1up) from "A Guide to the Fossil Invertebrate Animals in the Department of Geology and Palaeontology in the British Museum of Natural History," entitled "Radiolarian rock from the Lower Culm at Carzantic Quarry, near Launceston, Cornwall." After this comparison the evidence suggests organisms, in this similar to radiolarians.
 
-## Northwest Africa 12692.
+### Northwest Africa 12692.
 
 [Link to the Flickr Album for the Northwest Africa 12692 Meteorite Thin Section Images.](https://flic.kr/s/aHsmW5E3g5)
 
 Many inclusions of similar types, which if grouped into categories might number around seven to eight different forms. Excellent preservation of the original material. Dark black patches larger in size than some other meteorite thin sections. The size of the inclusions is diverse. Inclusions range in color from dark brownish-yellow with light gray minerals within them displaying structure; many inclusions include bright white olivine with even more curious structures within them resembling microfossils, as mentioned in historical papers in the carbonaceous meteorites.
 
-## Northwest Africa 2892.
+### Northwest Africa 2892.
 
 [Link to the Flickr Album for the Northwest Africa 2892 Meteorite Thin Section Images.](https://flic.kr/s/aHsmJxR2W1)
 
 One of the most remarkable meteorite thin sections, it contains Structures B, D, and E mentioned in the previous section. Inclusions are well preserved and have a diverse range of sizes, while the majority seem to be larger than other thin sections listed here. Color is mostly white with gray minerals of various shades organized into distinct structures; the brownish-yellow is a commmon stain on many inclusions. And some, like the inclusion mentioned in Structure E contain a smalt blue colored mineral. Many inclusions of similar types, which if grouped into categories might number around five distinct ones. Cross polarized light analysis shows clear boundaries between the individual specimens and beautiful colors arranged in stunning patters in some inclusions. The optical boundaries follow the form's own inner structure.
 
-## Northwest Africa 4910.
+### Northwest Africa 4910.
 
 [Link to the Flickr Album for the Northwest Africa 4910 Meteorite Thin Section Images.](https://flic.kr/s/aHsmvSQVdB)
 
 Another interesting meteorite thin section that resembles Korra Korrabes and Moorabie in description. The resemblance between these three meteorite thin sections in visible light provides a remarkable example of just how complicated the structure of the entire matrix can be! The number of forms is difficult to number for certain as many parts of organisms, their odds and ends, appear to be mixed up with possibly a few complete specimens.
 
-## Northwest Africa 7859.
+### Northwest Africa 7859.
 
 [Link to the Flickr Album for the Northwest Africa 7859 Meteorite Thin Section Images.](https://flic.kr/s/aHsmMsArha)
 
 As can be seen in [this annotated version](https://flic.kr/p/2oFDYmE) of the cross-polarized gigapixel image, there appears to be at least three large organized structures in this thin section. The largest, in the top-right, distinguishes itself amongst all the specimens observed in the collection. This relatively large and highly articulated inclusion appears to be composed of multiple, distinct parts connected together.
 
-## Northwest Africa 11344.
+### Northwest Africa 11344.
 
 [Link to the Flickr Album for the Northwest Africa 11344 Meteorite Thin Section Images.](https://flic.kr/s/aHsmGPJvgG)
 
 This meteorite thin section of Northwest Africa 11344 resembles Korra Korrabes and Moorabie in description, with some slight differences: some similar forms but mostly different types of fossils, especially Structure H, and there are dark structured inclusions which can be seen scattered throughout the matix that do not resemble the more common, irregular dark patches. The cross polarized light version reveals the profiles of the inclusions. The previously mentioned dark structured inclusions are extinguished in cross polarized light.
 
-## Northwest Africa 10669.
+### Northwest Africa 10669.
 
 [Link to the Flickr Album for the Northwest Africa 10669 Meteorite Thin Section Images.](https://flic.kr/s/aHsmvNmFsa)
 
 Thin sections of Northwest Africa 10669 are unique in their amazing density of inclusions and their characteristic patterns within these inclusions. The meteorite appears to be fossiliferous material, nothing but fossils. The closest other thin section in appearance might be the Northwest Africa 12692, but there are more circular inclusions in the Northwest Africa 10669 meteorite. The intricate structures within all these numerous inclusions is remarkable and in cross polarized light the thin section is revealed to be a mass of countless specimens cemented together. To sort each form out and classify them all might result in a dozen or more classifications.
 
-## Northwest Africa 7171.
+### Northwest Africa 7171.
 
 [Link to the Flickr Album for the Northwest Africa 7171 Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8CRN)
 
 The Northwest Africa 7171 meteorite, in thin section, appears similar to Northwest Africa 11344, Korra Korrabes, and Moorabie. However, in Northwest Africa 7171 the inclusions have a wider range of sizes and more white olivine in visible light. Most inclusions are the same brownish-yellow coloration mixed with shades of gray within, organized into various structures. The same forms that are seen in Northwest Africa 11344, Korra Korrabes, and Moorabie are seen here.
 
-## Northwest Africa 8773.
+### Northwest Africa 8773.
 
 [Link to the Flickr Album for the Northwest Africa 8773 Meteorite Thin Section Images.](https://flic.kr/s/aHsmGQWieE)
 
 Also similar to the Korra Korrabes and Moorabie thin sections, with the additional observation of some incredible specimens with remarkable preservation. The inclusion represented by Structure G represents one of most revealing finds in all the thin sections observed up to this day. This fossilized specimen has clear web-like appendages, resembling psuedomorphs extending from an organized structure. Its interior is full of intricate structures as mentioned in the section on Structure G. Other inclusions in this thin section show superb preservation and fine structures, see [NWA 8773 Meteorite Thin Section Image 9](https://flic.kr/p/2kUN5fm) and [Image 10](https://flic.kr/p/2kUSDQG). The cross polarized image reveals the individual specimens and their surrounding matrix.
 
-## Northwest Africa 4723.
+### Northwest Africa 4723.
 
 [Link to the Flickr Album for the Northwest Africa 4723 Meteorite Thin Section Images.](https://flic.kr/s/aHsmGQZ2Qt)
 
