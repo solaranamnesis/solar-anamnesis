@@ -2293,14 +2293,6 @@ Also similar to the Korra Korrabes and Moorabie thin sections, with the addition
 
 This thin section of Northwest Africa 4723, is similar to Korra Korrabes in description. Observed to be present are some fossils that appear to be complete mixed with the fragments of others. In the top left of the [Northwest Africa 4723 Meteorite Thin Section Gigapixel Image](https://flic.kr/p/2kqrW5j) there is a special example of a circular specimen that has a most remarkable layout; in the cross polarized image you can see it colored light greenish-blue, with the black mineral showing connections and structures. Other interesting inclusions can be seen and the observations seem to suggest the remains of various organisms, cemented together.
 
-## Northwest Africa 2224.
-
-[Link to the Flickr Album for the Northwest Africa 2224 Meteorite Thin Section Images.](https://flic.kr/s/aHsmwReNDn)
-
-## Northwest Africa 3118.
-
-[Link to the Flickr Album for the Northwest Africa 3118 Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8KQk)
-
 ---
 
 # Carbonaceous Meteorites and their Fossils.
@@ -2338,6 +2330,14 @@ Higher magnification view of a highly structured inclusion with clear intricate 
 ## Allende.
 
 [Link to the Flickr Album for the Allende Meteorite.](https://flic.kr/s/aHsmENsqo9)
+
+## Northwest Africa 2224.
+
+[Link to the Flickr Album for the Northwest Africa 2224 Meteorite Thin Section Images.](https://flic.kr/s/aHsmwReNDn)
+
+## Northwest Africa 3118.
+
+[Link to the Flickr Album for the Northwest Africa 3118 Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8KQk)
 
 ## Northwest Africa 5930.
 
