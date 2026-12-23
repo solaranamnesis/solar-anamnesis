@@ -2273,9 +2273,13 @@ This meteorite thin section of Northwest Africa 11344 resembles Korra Korrabes a
 
 [Link to the Flickr Album for the Northwest Africa 10669 Meteorite Thin Section Images.](https://flic.kr/s/aHsmvNmFsa)
 
+Thin sections of Northwest Africa 10669 are unique in their amazing density of inclusions and their characteristic patterns within these inclusions. The meteorite appears to be fossiliferous material, nothing but fossils. The closest other thin section in appearance might be the Northwest Africa 12692, but there are more circular inclusions in the Northwest Africa 10669 meteorite. The intricate structures within all these numerous inclusions is remarkable and in cross polarized light the thin section is revealed to be a mass of countless specimens cemented together. To sort each form out and classify them all might result in a dozen or more classifications.
+
 ## Northwest Africa 7171.
 
 [Link to the Flickr Album for the Northwest Africa 7171 Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8CRN)
+
+The Northwest Africa 7171 meteorite, in thin section, appears similar to Northwest Africa 11344, Korra Korrabes, and Moorabie. However, in Northwest Africa 7171 the inclusions have a large range of sizes and more white olivine in visible light. Most inclusions are the same brownish-yellow coloration mixed with shades of gray within, organized into various structures. The same forms that are seen in Northwest Africa 11344, Korra Korrabes, and Moorabie are seen here.
 
 ## Northwest Africa 8773.
 
