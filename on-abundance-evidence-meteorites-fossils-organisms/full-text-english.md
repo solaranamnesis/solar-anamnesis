@@ -2223,6 +2223,8 @@ The Moss Meteorite in thin section, under visible light, is mostly of a grayish 
 
 [Link to the Flickr Album for the Murchison Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8CTG)
 
+The Murchison Meteorite contains similar inclusions as in Kainsaz and Moss, however they are fewer in number, making the dark brownish-black matrix are larger percentage of the total coloration. Similar irregular inclusions, some of olivine, some of a brownish-yellow color, occur sporadically. Some white inclusions contain microfossils in them along with other structures within the inclusions.
+
 ### Allende.
 
 [Link to the Flickr Album for the Allende Meteorite.](https://flic.kr/s/aHsmENsqo9)
