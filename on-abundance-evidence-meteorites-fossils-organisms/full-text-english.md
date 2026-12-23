@@ -288,8 +288,6 @@
   - [Northwest Africa 4910.](#northwest-africa-4910)
   - [Northwest Africa 7859.](#northwest-africa-7859)
   - [Northwest Africa 11344.](#northwest-africa-11344)
-  - [Dar al Gani 1040.](#dar-al-gani-1040)
-  - [Allende.](#allende)
   - [Northwest Africa 10669.](#northwest-africa-10669)
   - [Northwest Africa 5930.](#northwest-africa-5930)
   - [Northwest Africa 7171.](#northwest-africa-7171)
@@ -304,6 +302,8 @@
     - [Northwest Africa 6445](#northwest-africa-6445)
     - [Northwest Africa 8345.](#northwest-africa-8345)
     - [Calama 005.](#calama-005)
+    - [Dar al Gani 1040.](#dar-al-gani-1040)
+    - [Allende.](#allende)
 - [Appendix.](#appendix)
   - [Additional scanned Meteorite Thin-Sections.](#additional-scanned-meteorite-thin-sections)
     - [Aba Panu.](#aba-panu)
@@ -2269,14 +2269,6 @@ As can be seen in [this annotated version](https://flic.kr/p/2oFDYmE) of the cro
 
 This meteorite thin section of Northwest Africa 11344 resembles Korra Korrabes and Moorabie in description, with some slight differences: some similar forms but mostly different types of fossils, especially Structure H, and there are dark structured inclusions which can be seen scattered throughout the matix that do not resemble the more common, irregular dark patches. The cross polarized light version reveals the profiles of the inclusions. The previously mentioned dark structured inclusions are extinguished in cross polarized light.
 
-## Dar al Gani 1040.
-
-[Link to the Flickr Album for the Dar al Gani Meteorite Thin Section Images.](https://flic.kr/s/aHsmECrGNj)
-
-## Allende.
-
-[Link to the Flickr Album for the Allende Meteorite.](https://flic.kr/s/aHsmENsqo9)
-
 ## Northwest Africa 10669.
 
 [Link to the Flickr Album for the Northwest Africa 10669 Meteorite Thin Section Images.](https://flic.kr/s/aHsmvNmFsa)
@@ -2334,6 +2326,14 @@ This meteorite thin section of Northwest Africa 11344 resembles Korra Korrabes a
 [Link to the Flickr Album for the Calama 005 Meteorite Thin Section Images.](https://flic.kr/s/aHskPf3qdY)
 
 Higher magnification view of a highly structured inclusion with clear intricate details that appears to be a fossil, look at the reddish-pink structure slightly to the left and above center in this [cross polarized thin section image from Calama 005](https://flic.kr/p/2aXLh4u).
+
+## Dar al Gani 1040.
+
+[Link to the Flickr Album for the Dar al Gani Meteorite Thin Section Images.](https://flic.kr/s/aHsmECrGNj)
+
+## Allende.
+
+[Link to the Flickr Album for the Allende Meteorite.](https://flic.kr/s/aHsmENsqo9)
 
 ---
 
