@@ -2237,13 +2237,13 @@ The features observed in the thin section of the Moorabie meteorite are amazingl
 
 [Link to Image of Northwest Africa 7302 Thin Section on Flickr.](https://flic.kr/p/2hWGYQd)
 
-Many radiolarians could be said to resemble impact spherules after a quick glance, however, the comparison is superficial. See this example of radiolarian chert as given in Kirkpatrick's _Nummulosphere Part 3_, [Plate 22: Figure A --- Section of Radiolarian Chert](https://cdn.solaranamnesis.com/RandolphKirkpatrick/Nummulosphere-Part3/Plate22-FigureA.png). And compare the entire matrix and inclusions of Northwest Africa 7302 with [Figure 7](https://archive.org/details/guidetofossilinv00brit/page/28/mode/1up) from "A Guide to the Fossil Invertebrate Animals in the Department of Geology and Palaeontology in the British Museum of Natural History," entitled "Radiolarian rock from the Lower Culm at Carzantic Quarry, near Launceston, Cornwall." After this comparison the evidence should be clear: these are organisms, in this case possibly radiolarians.
+Many radiolarians could be said to resemble impact spherules after a quick glance, however, the comparison is superficial. See this example of radiolarian chert as given in Kirkpatrick's _Nummulosphere Part 3_, [Plate 22: Figure A --- Section of Radiolarian Chert](https://cdn.solaranamnesis.com/RandolphKirkpatrick/Nummulosphere-Part3/Plate22-FigureA.png). And compare the entire matrix and inclusions of Northwest Africa 7302 with [Figure 7](https://archive.org/details/guidetofossilinv00brit/page/28/mode/1up) from "A Guide to the Fossil Invertebrate Animals in the Department of Geology and Palaeontology in the British Museum of Natural History," entitled "Radiolarian rock from the Lower Culm at Carzantic Quarry, near Launceston, Cornwall." After this comparison the evidence suggests organisms, in this similar to radiolarians.
 
 ## Northwest Africa 12692.
 
 [Link to the Flickr Album for the Northwest Africa 12692 Meteorite Thin Section Images.](https://flic.kr/s/aHsmW5E3g5)
 
-Compare the inclusions with Table 2 from _Über einige Bryozoen aus dem deutschen Unteroligozän_ (On Some Bryozoans from the German Lower Oligocene) by August Emanuel von Reuss.
+Many inclusions of similar types, which if grouped into categories might number around seven to eight different forms. Excellent preservation of the original material. Dark black patches larger in size than some other meteorite thin sections. The size of the inclusions is diverse. Inclusions range in color from dark brownish-yellow with light gray minerals within them displaying structure; many inclusions include bright white olivine with even more curious structures within them resembling microfossils, as mentioned in historical papers in the carbonaceous meteorites.
 
 ## Northwest Africa 2892.
 
