@@ -2267,6 +2267,8 @@ As can be seen in [this annotated version](https://flic.kr/p/2oFDYmE) of the cro
 
 [Link to the Flickr Album for the Northwest Africa 11344 Meteorite Thin Section Images.](https://flic.kr/s/aHsmGPJvgG)
 
+This meteorite thin section of Northwest Africa 11344 resembles Korra Korrabes and Moorabie in description, with some slight differences: some similar forms but mostly different types of fossils, especially Structure H, and there are dark structured inclusions which can be seen scattered throughout the matix that do not resemble the more common, irregular dark patches. The cross polarized light version reveals the profiles of the inclusions. The previously mentioned dark structured inclusions are extinguished in cross polarized light.
+
 ## Dar al Gani 1040.
 
 [Link to the Flickr Album for the Dar al Gani Meteorite Thin Section Images.](https://flic.kr/s/aHsmECrGNj)
