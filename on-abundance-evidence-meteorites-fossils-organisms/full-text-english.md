@@ -2255,6 +2255,8 @@ One of the most remarkable meteorite thin sections, it contains Structures B, D,
 
 [Link to the Flickr Album for the Northwest Africa 4910 Meteorite Thin Section Images.](https://flic.kr/s/aHsmvSQVdB)
 
+Another interesting meteorite thin section that resembles Korra Korrabes and Moorabie in description. The resemblance between these three meteorite thin sections in visible light provides a remarkable example of just how complicated the structure of the entire matrix can be! The number of forms is difficult to number for certain as many parts of organisms, their odds and ends, appear to be mixed up with possibly a few complete specimens.
+
 ## Northwest Africa 7859.
 
 [Link to the Flickr Album for the Northwest Africa 7859 Meteorite Thin Section Images.](https://flic.kr/s/aHsmMsArha)
