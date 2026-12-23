@@ -296,11 +296,11 @@
     - [Kainsaz.](#kainsaz)
     - [Moss.](#moss)
     - [Murchison.](#murchison)
+    - [Allende.](#allende)
     - [Northwest Africa 6445](#northwest-africa-6445)
     - [Northwest Africa 8345.](#northwest-africa-8345)
     - [Calama 005.](#calama-005)
     - [Dar al Gani 1040.](#dar-al-gani-1040)
-    - [Allende.](#allende)
     - [Northwest Africa 2224.](#northwest-africa-2224)
     - [Northwest Africa 3118.](#northwest-africa-3118)
     - [Northwest Africa 5930.](#northwest-africa-5930)
@@ -2309,6 +2309,10 @@ This thin section of Northwest Africa 4723, is similar to Korra Korrabes in desc
 
 [Link to the Flickr Album for the Murchison Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8CTG)
 
+## Allende.
+
+[Link to the Flickr Album for the Allende Meteorite.](https://flic.kr/s/aHsmENsqo9)
+
 ## Northwest Africa 6445
 
 [Link to the Flickr Album for the Northwest Africa 6445 Meteorite Thin Section Images.](https://flic.kr/s/aHskL7RFi4)
@@ -2326,10 +2330,6 @@ Higher magnification view of a highly structured inclusion with clear intricate 
 ## Dar al Gani 1040.
 
 [Link to the Flickr Album for the Dar al Gani Meteorite Thin Section Images.](https://flic.kr/s/aHsmECrGNj)
-
-## Allende.
-
-[Link to the Flickr Album for the Allende Meteorite.](https://flic.kr/s/aHsmENsqo9)
 
 ## Northwest Africa 2224.
 
