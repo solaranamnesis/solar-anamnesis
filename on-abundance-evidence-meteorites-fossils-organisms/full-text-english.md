@@ -2249,6 +2249,8 @@ Many inclusions of similar types, which if grouped into categories might number 
 
 [Link to the Flickr Album for the Northwest Africa 2892 Meteorite Thin Section Images.](https://flic.kr/s/aHsmJxR2W1)
 
+One of the most remarkable meteorite thin sections, it contains Structures B, D, and E mentioned in the previous section. Inclusions are well preserved and have a diverse range of sizes, while the majority seem to be larger than other thin sections listed here. Color is mostly white with gray minerals of various shades organized into distinct structures; the brownish-yellow is a commmon stain on many inclusions. And some, like the inclusion mentioned in Structure E contain a smalt blue colored mineral. Many inclusions of similar types, which if grouped into categories might number around five distinct ones. Cross polarized light analysis shows clear boundaries between the individual specimens and beautiful colors arranged in stunning patters in some inclusions. The optical boundaries follow the form's own inner structure.
+
 ## Northwest Africa 4910.
 
 [Link to the Flickr Album for the Northwest Africa 4910 Meteorite Thin Section Images.](https://flic.kr/s/aHsmvSQVdB)
