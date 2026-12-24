@@ -2273,6 +2273,8 @@ Thin sections of Northwest Africa 2224 are exquisite. One of the most important 
 
 [Link to the Flickr Album for the Northwest Africa 3118 Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8KQk)
 
+In visible and cross polarized light the Northwest Africa 3118 has some resemblance to Allende and Dar al Gani 1040, perhaps midway between the two, as the inclusions in Northwest Africa 3118 are more numerous than in Allende and there are fewer and smaller CAIs. The dark matrix is a larger percentage of the whole compared to Dar al Gani 1040. The inclusions observed in the Northwest Africa 3118 thin section are remarkable for their uniqueness, an example of Structure A can be seen in the center left of the [NWA 3118 Meteorite Thin Section - Gigapixel image](https://flic.kr/p/2kiAGEN). Several circular inclusions resemble fossil foraminifera, and have chambered structures as confirmed in cross polarized light.
+
 ### Northwest Africa 5930.
 
 [Link to the Flickr Album for the Northwest Africa 5930 Meteorite Thin Section Images.](https://flic.kr/s/aHsmJQ8u7A)
