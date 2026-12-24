@@ -2259,6 +2259,16 @@ Viewed in visible light, the thin section of Dar al Gani 1040 immediately is see
 
 [Link to the Flickr Album for the Northwest Africa 2224 Meteorite Thin Section Images.](https://flic.kr/s/aHsmwReNDn)
 
+Thin sections of Northwest Africa 2224 are exquisite. One of the most important I have examined. The excellent preservation and wide diversity of the inclusions, most of which appear to be complete fossils, makes this thin section of utmost value in understanding the organisms observed in the carbonaceous meteorites. In visible light, thin sections of Northwest Africa 2224 resemble Allende and other Vigarano type meteorites. In cross polarized light, each thin section of the Northwest Africa 2224 meteorite reveals at least ten different specimens. Some inclusions resemble polycistines of various kinds. For this meteorite a cross polarized reflected light gigapixel image has been created, this was performed on the fragment before it was shipped and thin sections formed from it. In other words, all gigapixel images of this specimen of Northwest Africa 2224 were created from the same fragment at different layers. In another specimen of Northwest Africa 2224, see [NWA 2224 Meteorite Thin Section - HDR image](https://flic.kr/p/2hz94zf), not the same fragment, similar inclusions can be seen, along with several large CAIs.
+
+[NWA 2224 Meteorite Surface - Gigapixel](https://flic.kr/p/RCmLng)
+
+[NWA 2224 Meteorite Thin Section - Gigapixel](https://flic.kr/p/24ejDF2)
+
+[NWA 2224 Meteorite Thin Section - Gigapixel](https://flic.kr/p/2fcQRVz)
+
+[NWA 2224 Meteorite Thin Section - XPL HDR](https://flic.kr/p/2hm1Yz8)
+
 ### Northwest Africa 3118.
 
 [Link to the Flickr Album for the Northwest Africa 3118 Meteorite Thin Section Images.](https://flic.kr/s/aHBqjD8KQk)
