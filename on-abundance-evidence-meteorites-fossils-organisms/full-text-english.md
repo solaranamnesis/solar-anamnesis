@@ -2247,7 +2247,7 @@ This thin section of Northwest Africa 8345 has a different appearance than the p
 
 [Link to the Flickr Album for the Calama 005 Meteorite Thin Section Images.](https://flic.kr/s/aHskPf3qdY)
 
-Higher magnification view of a highly structured inclusion with clear intricate details that appears to be a fossil, look at the reddish-pink structure slightly to the left and above center in this [cross polarized thin section image from Calama 005](https://flic.kr/p/2aXLh4u).
+The Calama 005 Meteorite looks similar to the Moss and Murchison Meteorites in visible and cross polarized light. The inclusions on high magnification are seen to contain many microfossils. Examples with microfossils: [Calama 005 Meteorite Image 8](https://flic.kr/p/2aYcany), [Calama 005 Meteorite Image 12](https://flic.kr/p/2cDDDoU), [Calama 005 Meteorite Image 19](https://flic.kr/p/RBKWmq), [Calama 005 Meteorite Image 6](https://flic.kr/p/RBDrP7), and [Calama 005 Meteorite Image 14](https://flic.kr/p/RBKqeb). An assortment of other inclusions with peculiar structures are visible. Higher magnification view of a highly structured inclusion with clear intricate details that appears to be a fossil, look at the reddish-pink structure slightly to the left and above center in this [cross polarized thin section image from Calama 005](https://flic.kr/p/2aXLh4u).
 
 ### Dar al Gani 1040.
 
