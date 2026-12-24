@@ -2253,7 +2253,7 @@ The Calama 005 Meteorite looks similar to the Moss and Murchison Meteorites in v
 
 [Link to the Flickr Album for the Dar al Gani Meteorite Thin Section Images.](https://flic.kr/s/aHsmECrGNj)
 
-Viewed in visible light, the thin section of Dar al Gani 1040 immediately is seen to be unique and possibly fossiliferous. While it has similar inclusions to other Vigarano type meteorites, the density and number of specimens and their fragments is much higher. The percentage of black matrix is minimal and seems only to be located in a thin layer between inclusions, and inside the inclusions in structured points. This thin section of Dar al Gani 1040 contains excellent preservation of specimens. One of the most remarkable is a nearly circular one, seen here in [Dar al Gani 1040 Meteorite Thin Section Image 2 and 3](https://flic.kr/p/2gnib9W) with a close up view of a portion of the interior structure: [Dar al Gani 1040 Meteorite Thin Section Image 1](https://flic.kr/p/2gnibrQ). In cross polarized light the inclusions can be sorted by their composition, some composed of numerous small compartments giving a rainbow of colors, while others having entire sections and compartments with similar types of polarization.
+Viewed in visible light, the thin section of Dar al Gani 1040 immediately is seen to be unique and fossiliferous. While it has similar inclusions to other Vigarano type meteorites, the density and number of specimens and their fragments is higher. The percentage of black matrix is minimal and seems only to be located in a thin layer between inclusions, and inside the inclusions in structured points. This thin section of Dar al Gani 1040 contains excellent preservation of specimens. One of the most remarkable is a nearly circular one, seen here in [Dar al Gani 1040 Meteorite Thin Section Image 2 and 3](https://flic.kr/p/2gnib9W) with a close up view of a portion of the interior structure: [Dar al Gani 1040 Meteorite Thin Section Image 1](https://flic.kr/p/2gnibrQ). In cross polarized light the inclusions can be sorted by their composition, some composed of numerous small compartments giving a rainbow of colors, while others having entire sections and compartments with similar types of polarization.
 
 ### Northwest Africa 2224.
 
@@ -2278,6 +2278,8 @@ In visible and cross polarized light the Northwest Africa 3118 has some resembla
 ### Northwest Africa 5930.
 
 [Link to the Flickr Album for the Northwest Africa 5930 Meteorite Thin Section Images.](https://flic.kr/s/aHsmJQ8u7A)
+
+In visible light Northwest Africa 5930 can be seen to contain numerous inclusions of various sizes, including a few CAIs of small to medium size. The occurrence of numerous spherical inclusions is observed; they are transparent, white olivine with intricate internal structures. Structures A and B occur frequently in this meteorite. The complexity of some inclusions suggests organisms and the entire thin section appears full of fossils. Some inclusions appear to resemble cross sections of corals, see [NWA 5930 Meteorite Thin Section - Image 2](https://flic.kr/p/2j9NERY) and [NWA 5930 Meteorite Thin Section - Image 4](https://flic.kr/p/2j9SG6s). While other inclusions demonstrate a previously liquid state, where an inclusion is sliced in half with the matrix material filling the space between the two halves: [NWA 5930 Meteorite Thin Section - Image 1](https://flic.kr/p/2j8muLp). Other inclusions contain internal structures that resemble polycistines, like: [NWA 5930 Meteorite Thin Section - Image 10](https://flic.kr/p/2jaaGgt).
 
 ---
 
