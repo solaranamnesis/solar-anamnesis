@@ -2253,6 +2253,8 @@ Higher magnification view of a highly structured inclusion with clear intricate 
 
 [Link to the Flickr Album for the Dar al Gani Meteorite Thin Section Images.](https://flic.kr/s/aHsmECrGNj)
 
+Viewed in visible light, the thin section of Dar al Gani 1040 immediately is seen to be unique and possibly fossiliferous. While it has similar inclusions to other Vigarano type meteorites, the density and number of specimens and their fragments is much higher. The percentage of black matrix is minimal and seems only to be located in a thin layer between inclusions, and inside the inclusions in structured points. This thin section of Dar al Gani 1040 contains excellent preservation of specimens. One of the most remarkable is a nearly circular one, seen here in [Dar al Gani 1040 Meteorite Thin Section Image 2 and 3](https://flic.kr/p/2gnib9W) with a close up view of a portion of the interior structure: [Dar al Gani 1040 Meteorite Thin Section Image 1](https://flic.kr/p/2gnibrQ). In cross polarized light the inclusions can be sorted by their composition, some composed of numerous small compartments giving a rainbow of colors, while others having entire sections and compartments with similar types of polarization.
+
 ### Northwest Africa 2224.
 
 [Link to the Flickr Album for the Northwest Africa 2224 Meteorite Thin Section Images.](https://flic.kr/s/aHsmwReNDn)
