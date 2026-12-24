@@ -32,7 +32,7 @@
 - **G-3 — Links.** Recurring `github.com/solaranamnesis/...` links are placeholders / truncated slugs. Verify every one resolves before the build; do not shorten or "repair" them by guesswork. See **V-1**.
 - **G-4 — Blockquotes.** Confirm all blockquotes against the originals. Translations are flagged as the author's working translations only for Timofejev; every other translated quotation needs an explicit "translation" note or a checked source, consistently applied.
 - **G-5 — Dashes.** Normalise `---` vs em dash `—` across the manuscript; do not touch `---` used as markdown horizontal rules or YAML, if any.
-- **G-6 — Inline formatting.** Normalise nested bold/italics (e.g. `_**…**_`, `**_…_**`) to a single convention.
+- **G-6 — Inline formatting.** Normalise nested bold/italics (e.g. `_**…**_`, `**_…_**`) to a single convention. Prefer underscore _ for italics. 
 - **G-7 — Meteorite-name spellings.** Standardise globally: *Orgueil*, *Tadjera*, *Mezo-Madaras*, *Cold Bokkeveld* (not "Bokkeveldt"; but keep "Bokkeveldt" **only** inside direct quotations or verbatim titles), *Knyahinya* (choose one of Knyahinya / Knyahynia and apply), *Mighei* (not "Migéi").
 - **G-8 — `polycistines` → `polycystines`** globally (Sections 31–32).
 - **G-9 — "Sir William Thomson" vs "Kelvin".** Standardise. Recommendation: "William Thomson (later Lord Kelvin)" on first mention, then one consistent form; do not replace inside the titles of quoted papers.
