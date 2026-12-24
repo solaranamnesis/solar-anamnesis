@@ -2241,6 +2241,8 @@ The Northwest Africa 6445 Meteorite thin section has a similar appearance to the
 
 [Link to the Flickr Album for the Northwest Africa 8345 Meteorite Thin Section Images.](https://flic.kr/s/aHsmzvY66B)
 
+This thin section of Northwest Africa 8345 has a different appearance than the prior carbonaceous meteorites. The number of inclusions is larger, and there are areas colored brownish yellow, light gray, and black as well. In areas the thin section resembles some of the non-carbonaceous meteorites like Korra Korrabes, but with smaller inclusions. Cross polarized light colors are mostly muted grays and the inclusions have yellow and red shades. High magnification observation of some inclusions reveal intricate structures inside the inclusion, some appear to be parts of larger organisms while others contain microfossils. Some structures exhibit characteristic tube like structures with small dark points interspersed in the tubes, see [NWA 8345 Meteorite Thin Section Image 3, 4, and 5](https://flic.kr/p/Sr5XaQ). For microfossils, which are frequently see in these hexagonal crystals that are connected by some kind of tissue, see [NWA 8345 Meteorite Thin Section Image 2](https://flic.kr/p/2cXYoC6). Another highly curious inclusion: [NWA 8345 Meteorite Thin Section Image 1](https://flic.kr/p/SdE9p5).
+
 ### Calama 005.
 
 [Link to the Flickr Album for the Calama 005 Meteorite Thin Section Images.](https://flic.kr/s/aHskPf3qdY)
