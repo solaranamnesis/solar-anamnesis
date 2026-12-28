@@ -6,4 +6,4 @@ To perform an objective analysis of the images, the AI will analyze the jpeg ima
 
 The images will remain on Flickr, as I own the copyright of the images. The images were take at my expense, and I am not affiliated with any institution. Uploading my images to one of the recommended platforms requires giving up my license, therefore I will not do this.
 
-All other editorial comments that can be addressed with AI can proceed and the AI can update the full-text-english.md file as needed, if any require answers from human, leave TODO comments, and leave updates in a new file EDITORIAL-NOTES-v3.md file. Create PR.
+All other editorial comments that can be addressed with AI can proceed and the AI can update the full-text-english.md file as needed, if any require answers from human, leave TODO comments, and leave updates in a new file EDITORIAL-NOTES-v3.md file. Create PR to keep track of changes across sessions. Can separate into multiple sessions.
