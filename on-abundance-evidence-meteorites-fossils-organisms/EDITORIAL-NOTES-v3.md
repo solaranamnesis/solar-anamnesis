@@ -66,9 +66,26 @@ Requested for A-3 and A-4. **The answer is yes: such work exists, and it include
 
 Not covered by any check here: the linked papers' figures (not viewed) and a petrologist's opinion.
 
+### Your response on Image 7, and follow-up checks
+
+**What you reported,** having bought and read Tsuchiyama et al. (2004): its figures resemble NWA 533 Images 1–3, NWA 5426 Image 1 and small patches of some inclusions (e.g. in Barratta), but not NWA 5930 Image 7. You read the patches as local melting and recrystallization, and forms like Image 7 as organisms replaced by minerals.
+
+**Correction to the list above:** Tsuchiyama et al. reproduce **only barred olivine**, one chondrule type and a small minority of chondrules. Other forms not resembling it is expected. Porphyritic and radial types have their own experiments (Lofgren & Russell 1986; Lofgren 1989; Nagashima et al. 2006).
+
+**Checks on your store images** (the AI's reading, web resolution):
+
+- [Image 9](https://flic.kr/p/2ja87u3) is the cross-polarized view of the Image 7 object (confirmed by feature matching). Rim and adjacent bars share colors: blue at the top, red-orange at the bottom. That is how one crystal behaves, and it is the signature of barred olivine.
+- [Image 19](https://flic.kr/p/2ja9pff), same stone, shows two more rimmed, barred objects. In the larger one, the direction of the bars changes where the crystal orientation changes.
+- Image 13 (close-up of another such object): the transverse lines are parallel to one another, not radial.
+- On replacement: olivine does not grow from water at the low temperatures that preserve fossil shapes. If these bars are olivine, as they appear to be, they crystallized hot.
+
+**Verdict unchanged** for Image 7: barred olivine accounts for it. **What would change it:** a wall or outline that runs straight across areas of different color in cross-polarized light.
+
+The zoomable gallery on `cdn.solaranamnesis.com` does not resolve from the AI's environment. Cropped screenshots pasted into the chat work.
+
 ## Questions for you
 
-1. Having compared Image 7 with Tsuchiyama et al. (2004), should it remain the lead example for Structure A?
+1. Given that Image 9 shows the rim and bars sharing colors, should Image 7 remain the lead example for Structure A?
 2. Which photograph shows the transverse structures aligned radially on the dark patch?
 3. Will you add the two missing photographs to the store?
 4. Does "Frequently raised Criticisms." concede only what you are prepared to concede?
