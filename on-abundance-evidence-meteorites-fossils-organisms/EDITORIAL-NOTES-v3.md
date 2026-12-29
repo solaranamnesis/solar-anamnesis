@@ -74,21 +74,36 @@ Not covered by any check here: the linked papers' figures (not viewed) and a pet
 
 **Checks on your store images** (the AI's reading, web resolution):
 
-- [Image 9](https://flic.kr/p/2ja87u3) is the cross-polarized view of the Image 7 object (confirmed by feature matching). Rim and adjacent bars share colors: blue at the top, red-orange at the bottom. That is how one crystal behaves, and it is the signature of barred olivine.
-- [Image 19](https://flic.kr/p/2ja9pff), same stone, shows two more rimmed, barred objects. In the larger one, the direction of the bars changes where the crystal orientation changes.
+- **Correction:** an earlier version of these notes called [Image 9](https://flic.kr/p/2ja87u3) the cross-polarized view. You report that it was taken in mostly visible light, with the polarizers only about 10–20° toward crossed. Its blue and red-orange colors are withdrawn as evidence.
+- The fully crossed view is [XPL HDR](https://flic.kr/p/2hAuX5U). In your crop and the store copy, the rim and bars of the Image 7 object show the same grey (warmer toward the upper right, rim and bars alike), with black between the bars. That is how one crystal behaves, as in barred olivine. Grey rather than bright color can occur where olivine is cut at certain angles; low-calcium pyroxene also looks grey. One stage angle cannot tell these apart.
+- [Image 19](https://flic.kr/p/2ja9pff), same stone, shows two more rimmed, barred objects. In the XPL HDR mosaic, the areas where their bars run in different directions also differ in color or go dark, as separate crystals would.
 - Image 13 (close-up of another such object): the transverse lines are parallel to one another, not radial.
 - On replacement: olivine does not grow from water at the low temperatures that preserve fossil shapes. If these bars are olivine, as they appear to be, they crystallized hot.
 
-**Verdict unchanged** for Image 7: barred olivine accounts for it. **What would change it:** a wall or outline that runs straight across areas of different color in cross-polarized light.
+**Verdict unchanged** for Image 7: a standard barred crystal texture accounts for it. **What would change it:** a wall or outline that runs straight across areas of different color in cross-polarized light.
 
 The zoomable gallery on `cdn.solaranamnesis.com` does not resolve from the AI's environment. Cropped screenshots pasted into the chat work.
 
+### Your point on silica skeletons and melting
+
+**What you reported:** siliceous skeletons such as diatom frustules have been seen to survive some cooler lavas, and Kirkpatrick showed that they can survive very high temperatures.
+
+**Applied** to "The forms sit inside bodies that were once molten", with these limits:
+
+- Kirkpatrick's furnace tests used a radiolarian earth, not diatoms. The run that kept identifiable radiolaria was cooled just as it reached melting.
+- Fine pores of diatom frustules survive firing to about 950° C and collapse above about 1100° C ([2021 study](https://doi.org/10.1111/jace.17611); no melt was in contact).
+- I found no published report of diatoms surviving inside a lava. Van Eaton et al. (2013), _Geology_ 41, found them in volcanic ash from an eruption through a lake.
+- Barred olivine implies essentially complete melting, so the point does little for the Image 7 object.
+
+Also fixed in the Kirkpatrick entry: 1600° C is the melting point he gives for silica, not a temperature just above it.
+
 ## Questions for you
 
-1. Given that Image 9 shows the rim and bars sharing colors, should Image 7 remain the lead example for Structure A?
+1. Given that the XPL HDR view shows the rim and bars sharing one grey, should Image 7 remain the lead example for Structure A?
 2. Which photograph shows the transverse structures aligned radially on the dark patch?
 3. Will you add the two missing photographs to the store?
 4. Does "Frequently raised Criticisms." concede only what you are prepared to concede?
+5. Which report do you have of diatoms surviving a lava?
 
 TODO comments in the manuscript also ask about blinded classification (Q-10), origin scenario (Q-5), sizes (Q-2, Q-7) and provenance (Q-6). The rest (Q-1, Q-4, Q-8, Q-9) are added as later sessions reach them.
 
