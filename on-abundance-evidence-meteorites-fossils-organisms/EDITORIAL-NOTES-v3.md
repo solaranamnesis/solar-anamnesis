@@ -97,6 +97,8 @@ The zoomable gallery on `cdn.solaranamnesis.com` does not resolve from the AI's 
 
 Also fixed in the Kirkpatrick entry: 1600° C is the melting point he gives for silica, not a temperature just above it. This closes that part of the open Kirkpatrick item under "Not yet applied" in `EDITORIAL-NOTES.md`. The new sources in this section were checked through web search results only; the papers themselves were not opened.
 
+**Follow-up.** You found no report of diatoms inside lava either, so the manuscript now says that none is known to me. You pointed to a [dino-world.com page](https://dino-world.com/how-fossils-form-inside-lava-flows-4-33035/) about fossils in lava. It does not load from here. The passage you quoted speaks of chemical fossils; the abstract I found for Peckmann et al. (2008) reports mineralized filaments in vesicles. The manuscript cites the research itself rather than the web page. These organisms moved into rock that had already cooled, so they support a late-arrival reading, not survival through a melt.
+
 ## Questions for you
 
 1. Given that the XPL HDR view shows the rim and bars sharing one grey, should Image 7 remain the lead example for Structure A?
