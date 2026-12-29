@@ -305,6 +305,19 @@
   - [Northwest Africa 7171.](#northwest-africa-7171)
   - [Northwest Africa 8773.](#northwest-africa-8773)
   - [Northwest Africa 4723.](#northwest-africa-4723)
+- [Frequently raised Criticisms.](#frequently-raised-criticisms)
+  - [These are chondrules, not organisms.](#these-are-chondrules-not-organisms)
+  - [The forms sit inside bodies that were once molten.](#the-forms-sit-inside-bodies-that-were-once-molten)
+  - [They share the optics of the mineral around them, so they are crystals.](#they-share-the-optics-of-the-mineral-around-them-so-they-are-crystals)
+  - [The forms are terrestrial contamination.](#the-forms-are-terrestrial-contamination)
+  - [Heat would have destroyed any fossil.](#heat-would-have-destroyed-any-fossil)
+  - [There is no organic matter in the forms.](#there-is-no-organic-matter-in-the-forms)
+  - [Shape alone proves nothing.](#shape-alone-proves-nothing)
+  - [You see what you want to see.](#you-see-what-you-want-to-see)
+  - [There was no time or place for such organisms.](#there-was-no-time-or-place-for-such-organisms)
+  - [Soft-bodied larvae would not fossilize.](#soft-bodied-larvae-would-not-fossilize)
+  - [The old claims were answered in the 1880s.](#the-old-claims-were-answered-in-the-1880s)
+  - [This book has not been peer-reviewed.](#this-book-has-not-been-peer-reviewed)
 - [Appendix.](#appendix)
   - [Additional scanned Meteorite Thin-Sections.](#additional-scanned-meteorite-thin-sections)
     - [Aba Panu.](#aba-panu)
@@ -383,13 +396,13 @@ You and I would recognize those forms instantly. They are **nummulites** --- the
 
 That is not an easy question, and pretending otherwise would doom this book. So let me tell you honestly what the tests are --- and what they show.
 
-**Test one: build it from scratch.** Take the raw material, dissolve it, recrystallize it under the low pressures of the swirling cloud that predates planets, and see if these forms appear. Or higher pressures if one supposes an igneous process. If all of them can be made without life --- with the same intricacy and the same recurrence --- the case collapses. I searched the literature for such an experiment with photographic proof. I found claims --- but no photographs. There are illustrations by Vogt from 1882 that attempt to do this but do not succeed. If the sections exist, I would genuinely like to see them, and I invite the reader to lay them beside mine. See Structure A (NWA 5930 Meteorite Thin Section: Image 7) below and try to create that abiotically! 
+**Test one: build it from scratch.** Take the raw material, dissolve it, recrystallize it under the low pressures of the swirling cloud that predates planets, and see if these forms appear. Or higher pressures if one supposes an igneous process. If all of them can be made without life --- with the same intricacy and the same recurrence --- the case collapses. There are illustrations by Vogt from 1882 that attempt to do this but do not succeed, and my first search of the literature found claims but no photographs. In fact, part of the test has been run. Experiments that melt and cool silicate mixtures reproduce the standard textures of chondrules, the rounded bodies that fill most chondrites: [porphyritic and radial pyroxene](https://doi.org/10.1016/0016-7037(86)90133-X), [barred olivine](https://doi.org/10.1016/0016-7037(90)90303-3), and [barred olivine with its outer rim](https://doi.org/10.1016/S0016-7037%2803%2900448-4). A form that falls within what those experiments produce cannot by itself count as evidence of life. If experiments also reproduce the particular features listed under each Structure below, I would genuinely like to see them, and I invite the reader to lay them beside mine. Begin with Structure A (NWA 5930 Meteorite Thin Section: [Image 7](https://flic.kr/p/2ja9cia)): set it beside the laboratory barred olivine and ask what it has that the experiment does not.<!-- TODO(author): compare Image 7 with the figures in Tsuchiyama et al. (2004). The AI reads Image 7 as a barred-olivine chondrule (see EDITORIAL-NOTES-v3.md). Should it remain the lead example? -->
 
 **Test two: compare with known rocks.** Geologists classify Earth's rocks by comparison --- igneous, sedimentary, metamorphic --- and they know their fossils. On Earth, a rock packed with nummulites sits naturally among reef limestones, coquina, and fusulinid limestone, and only superficially resembles any lifeless rock; the difference is immediate under the microscope. Throughout this book, meteorite images are placed beside these terrestrial twins. Judge for yourself.
 
 **Test three: read the light.** In cross-polarized light, each crystal in a thin section brightens and darkens as a unit, and its boundaries follow the crystal's own geometry --- grain edges, cleavages, twin planes. Something that landed on the slide from outside does not join that pattern; something that grew with the rock does. A structure that was once living and was then mineralized, wall by wall, the way Earth's fossils were, should leave a different record: optical boundaries that follow the walls and chambers of the structure rather than the geometry of a crystal. So the paired photographs do two jobs. They separate what belongs to the stone from what landed on it --- the test that settled my doubts about contamination at the bench --- and they let you ask whether the optical pattern inside a form follows the form or follows the crystal. Handedness is a different question. Living things build their molecules with a one-directional "handedness," like left-handed threads on a screw, and if that holds on other worlds it may leave a trace in the organic matter of a stone --- but that is measured by chemistry on extracted material, not with a polarizing microscope, and these photographs cannot show it. Note: this test cannot by itself distinguish a fossil from a crystal; it establishes where a form belongs and what its optical structure is.<!-- EDITOR Q: for each class of form, which do you observe: (a) optical continuity with the host crystal, or (b) optical boundaries that follow the form's own walls? They support different conclusions, and the earlier contamination paragraph describes (a). -->
 
-**Test four: ask the stone itself.** Nature has already run the heating experiment. When a meteorite streaks through the atmosphere, its surface melts and chars --- the black fusion crust --- while its interior stays cool and untouched. Look at any meteorite, and you can see, side by side, what a few seconds of intense heat does to structure, and what four and a half billion years looks like in an interior the fall never touched. In thin section, the fusion crust is a clearly distinguishable 1-3 mm. dark black feature that does not even come close to altering anything in the interior. The interiors I will show you --- of stones like Saratov and Knyahinya --- are of an organizational complexity that no one, to my knowledge, has ever produced in a laboratory from raw materials. Not with _words_, but with _photographs_: that is the standard this book holds itself to.
+**Test four: ask the stone itself.** Nature has already run the heating experiment. When a meteorite streaks through the atmosphere, its surface melts and chars --- the black fusion crust --- while its interior stays cool and untouched. Look at any meteorite, and you can see, side by side, what a few seconds of intense heat does to structure, and what four and a half billion years looks like in an interior the fall never touched. In thin section, the fusion crust is a clearly distinguishable 1-3 mm. dark black feature that does not even come close to altering anything in the interior. The fall, in other words, is not what shaped the interiors. Their earlier history is another matter: Saratov (class L4) and Knyahinya (class L/LL5), both observed falls, were also heated on the parent body from which they came, and any reading of their forms has to allow for that. Their interiors are strikingly complex, but complexity alone is not the test, since laboratory melts reproduce the standard chondrule textures. The test is whether the particular forms I point to fall outside what the experiments make. Not with _words_, but with _photographs_: that is the standard this book holds itself to.
 
 ## Life Builds with Stone.
 
@@ -439,6 +452,8 @@ The chapters ahead proceed in two parts:
 
 - **The History** --- the forgotten two-century lineage, from Chladni, Biot, Berzelius, and Hahn to the present --- told through their own words and images.
 - **The Evidence** --- my gigapixel photomicrographs of 136 thin sections, paired plane-light and cross-polarized views, placed beside their terrestrial fossil counterparts, including modern sponges, their larvae, and other living builders of mineral architecture.
+
+The criticisms most often raised against this reading are collected, with answers, under [Frequently raised Criticisms.](#frequently-raised-criticisms)
 
 **A word on what this book claims.** It does not claim that any single photograph proves a fossil: a single striking image can always be matched by some crystal somewhere. It claims that **the evidence is cumulative** --- many forms, in many stones, recurring in consistent patterns --- and that careful people have shared the same suspicion for two centuries. Whether that adds up to proof is for you, and ultimately for measurements that other laboratories can repeat, to decide. To emphasize: this paper does not make any claim about _living and viable organisms in meteorites_, strictly _fossil_. I have included some historical works related to panspermia, since this is a more encompassing proof than proving fossil life in meteorites; however, if life or its spores can successfully spread amongst worlds, then fossils will too. To investigate panspermia further, and the transport of living and viable organisms between planetary bodies, I would suggest a project to capture freshly fallen gelatinous meteorites or balloon experiments in the upper atmosphere to capture particles far above the surface of the Earth like those by Milton Wainwright.
 
@@ -2158,7 +2173,7 @@ The first part of this section presents some newly discovered individual specime
 
 https://flic.kr/s/aHsmGQBSBE
 
-In thin section the outer profile rim is nearly circular, with small mulberry like, characteristic protuberances extending out into the matrix. Bilateral symmetry is exhibited overall, especially in the interior. Most thin section occurrences show a transparent olivine interior with a dark, blackish-brown or grey colored secondary mineral organized in a highly peculiar manner, showing structure. A singular dark ellipsoid patch that is difficult to detail in visible light due to its dark color, is typically located exactly at the boundary of the outer circular rim and the interior, the organized secondary mineral; it appears to be some kind of rooting point or even to be like the siphon or pump that might ingest food from the external environment and circulate this food through its interior. The entire interior structure of the secondary mineral is always structurally aligned with respect to this tiny dark patch. Close up inspection of the interior, maze-like structure, on zoom reveals countless [organized transverse structures](https://flic.kr/p/2pxtymZ) inside this central inner circular structure; these transverse structures appear _only_ in this region: in the outer ring they do not show! Critically, all interior transverse structures align radially with respect to this patch, suggesting **developmental organization rather than random crystallization**. In some cases, there are exceedingly long channels that traverse large sections of the entire central circular region. Cross polarized light reveals extensive interior regions that extinguish uniformly, indicating optical continuity across the region. This uniformity argues against polycrystalline aggregation and suggests either: _(a)_ mineral replacement of organic tissue that preserved its form, or _(b)_ a single-crystal replacement event with uniform orientation. Optical continuity _alone_ does not distinguish these from an abiotic single crystal with skeletal or radial growth. <!-- EDITOR: molecular chirality cannot be inferred from extinction in thin section, so that inference was removed. --> A close zoom reveals a dense maze of what appears to be the interior, sometime filled with tiny shapes that appear similar to sponge larva. Nearly perfect preservation of the fine structures in thin section slides: Allende, Northwest Africa 5930, Northwest Africa 2224 Meteorites. Considering the terrestrial sponge, Porifera, and its niche and habitus, I would consider it as possibly a similar type species occupying a similar niche and mode of living; particularly deep-water lithistid sponges showing internal canal systems.
+In thin section the outer profile rim is nearly circular, with small mulberry like, characteristic protuberances extending out into the matrix. Bilateral symmetry is exhibited overall, especially in the interior. Most thin section occurrences show a transparent olivine interior with a dark, blackish-brown or grey colored secondary mineral organized in a highly peculiar manner, showing structure. A singular dark ellipsoid patch that is difficult to detail in visible light due to its dark color, is typically located exactly at the boundary of the outer circular rim and the interior, the organized secondary mineral; it appears to be some kind of rooting point or even to be like the siphon or pump that might ingest food from the external environment and circulate this food through its interior. The entire interior structure of the secondary mineral is always structurally aligned with respect to this tiny dark patch. Close up inspection of the interior, maze-like structure, on zoom reveals countless [organized transverse structures](https://flic.kr/p/2pxtymZ) inside this central inner circular structure; these transverse structures appear _only_ in this region: in the outer ring they do not show! Critically, all interior transverse structures align radially with respect to this patch, suggesting **developmental organization rather than random crystallization**.<!-- TODO(author): in NWA 5930 Image 7 the transverse lines run roughly parallel to one another, at right angles to the bars, and do not converge on the dark patch. Which photograph shows the radial alignment described here? --> In some cases, there are exceedingly long channels that traverse large sections of the entire central circular region. Cross polarized light reveals extensive interior regions that extinguish uniformly, indicating optical continuity across the region. This uniformity argues against polycrystalline aggregation and suggests either: _(a)_ mineral replacement of organic tissue that preserved its form, or _(b)_ a single-crystal replacement event with uniform orientation. Optical continuity _alone_ does not distinguish these from an abiotic single crystal with skeletal or radial growth. <!-- EDITOR: molecular chirality cannot be inferred from extinction in thin section, so that inference was removed. --> A close zoom reveals a dense maze of what appears to be the interior, sometime filled with tiny shapes that appear similar to sponge larva. Nearly perfect preservation of the fine structures in thin section slides: Allende, Northwest Africa 5930, Northwest Africa 2224 Meteorites. Considering the terrestrial sponge, Porifera, and its niche and habitus, I would consider it as possibly a similar type species occupying a similar niche and mode of living; particularly deep-water lithistid sponges showing internal canal systems.
 
 ### Structure B.
 
@@ -2375,6 +2390,108 @@ Also similar to the Korra Korrabes and Moorabie thin sections, with the addition
 [Link to the Flickr Album for the Northwest Africa 4723 Meteorite Thin Section Images.](https://flic.kr/s/aHsmGQZ2Qt)
 
 This thin section of Northwest Africa 4723, is similar to Korra Korrabes in description. Observed to be present are some fossils that appear to be complete mixed with the fragments of others. In the top left of the [Northwest Africa 4723 Meteorite Thin Section Gigapixel Image](https://flic.kr/p/2kqrW5j) there is a special example of a circular specimen that has a most remarkable layout; in the cross polarized image you can see it colored light greenish-blue, with the black mineral showing connections and structures. Other interesting inclusions can be seen and the observations seem to suggest the remains of various organisms, cemented together.
+
+---
+
+# Frequently raised Criticisms.
+
+The objections below are the ones most likely to be raised against the reading argued in this book. Each is stated as strongly as I can state it, followed by the best answer I have and by what remains open. Where an answer is incomplete, it says so.<!-- TODO(author): this is a first draft written in your voice. Check that each concession is one you are prepared to make. -->
+
+## These are chondrules, not organisms.
+
+**The objection.** The rounded bodies in chondrites are chondrules: droplets of silicate melt that crystallized in space. Vogt argued in 1882 that such forms are crystals, modern petrology agrees about chondrules, and laboratories make their textures without life: [porphyritic and radial pyroxene](https://doi.org/10.1016/0016-7037(86)90133-X), [barred olivine](https://doi.org/10.1016/0016-7037(90)90303-3), and [barred olivine with its rim](https://doi.org/10.1016/S0016-7037%2803%2900448-4) (see the review by [Hewins and colleagues, 2005](https://adsabs.harvard.edu/pdf/2005ASPC..341..286H)).
+
+**My answer.** For most chondrules the objection is right, and this book does not dispute it. A rounded body with a porphyritic, barred or radial texture is not by itself evidence of life. That applies to one of my own lead examples: [Image 7](https://flic.kr/p/2ja9cia) of Northwest Africa 5930 has the rim and parallel bars of a barred-olivine chondrule. The case has to rest on features that the standard textures do not account for, such as those listed under Structures A to H, and each has to be shown, not assumed.
+
+**Still open.** A census: every inclusion in a set of slides sorted into the standard chondrule types, calcium-aluminum-rich inclusions and other known components, with the remainder reported. Until then this objection stands for any form that fits a standard type.
+
+## The forms sit inside bodies that were once molten.
+
+**The objection.** No organism survives the melting of silicate rock. A structure inside a chondrule crystallized from the melt and cannot be older than it.
+
+**My answer.** This is correct for any body that is in fact a solidified melt droplet. The fossil reading therefore requires that the particular body in question is not one: for example, that it is a mineral replacement of an organism. That has to be argued body by body, from composition and texture, not from outline.
+
+**Still open.** Compositional maps of the Structures, showing whether their materials and zoning are those of a crystallized melt or of a replacement.
+
+## They share the optics of the mineral around them, so they are crystals.
+
+**The objection.** In cross-polarized light, parts of these forms brighten and darken together with their host, as one crystal does. A crystal that grew as a skeleton, as barred olivine does, looks exactly like this.
+
+**My answer.** Optical continuity on its own does not settle the question either way. Living skeletons can also behave as single crystals (the porous calcite plates of sea urchins and crinoids are a familiar example), and so can skeletal crystals grown from a melt. What would count is a boundary that follows the walls of the structure against the geometry of the crystal. In the thin section of Northwest Africa 2892 the optical boundaries follow the form's own inner structure.
+
+**Still open.** Photographs of each form in cross-polarized light at several stage angles. A boundary that belongs to the object turns with the specimen; the dark cross of a radiating crystal fan stays aligned with the polarizers.
+
+## The forms are terrestrial contamination.
+
+**The objection.** Meteorites lie on the ground, sit for a century in museum drawers, and are cut with water and grit. One stone of the Orgueil fall was found to hold plant fragments, coal and a glue-like protein, apparently added accidentally or deliberately soon after 1864 ([Anders and colleagues, 1964](https://www.jstor.org/stable/1713934)).
+
+**My answer.** The affair is real, and every claim about Orgueil has to carry its provenance with it. Three things limit what contamination can explain. Something that lands on a slide answers polarized light differently from the mineral beneath it, which rules out much contamination at the bench, though not contamination of the stone before it was cut. The very low nitrogen that Hoover reports on freshly broken surfaces of Orgueil and related stones argues against recent biology, though it cannot exclude an ancient terrestrial contaminant, and it was not measured on my sections. And the forms I describe recur in independent stones prepared independently.
+
+**Still open.** Many of the Northwest Africa stones are finds, which lay on the ground for an unknown time. The weight should fall on observed falls, such as Allende, Murchison, Moss, Kainsaz, Saratov and Knyahinya, and on forms enclosed in unfractured mineral rather than along cracks.
+
+## Heat would have destroyed any fossil.
+
+**The objection.** The stones came through the atmosphere glowing, and many were heated on their parent bodies before that.
+
+**My answer.** Atmospheric heating is shallow: it leaves a thin fusion crust over a cold interior, as Daubrée showed. Heating on the parent body is a separate matter. Claus and Nagy report that the interiors of some carbonaceous meteorites apparently were not heated above about 200° C, but many ordinary chondrites, including Saratov (L4) and Knyahinya (L/LL5), were metamorphosed on their parent bodies. In those, only forms preserved as mineral could have survived.
+
+**Still open.** A check that can be made on existing slides: if heating erased fine structure, the claimed forms should grow less distinct with increasing petrologic type. Chondrule textures also blur with heating, so the check needs the census above to tell the two apart.
+
+## There is no organic matter in the forms.
+
+**The objection.** A shape made of olivine or iron minerals is a mineral, not a remnant of life.
+
+**My answer.** Most of Earth's fossils are preserved in mineral, by permineralization or replacement, as discussed under "What Fossils are made of." And the carbonaceous meteorites, where several of these forms occur, contain indigenous organic matter.
+
+**Still open.** That the organic matter and the forms lie in the same stone does not show that it lies in the forms. Mapping the carbon on the forms themselves, for example by Raman spectroscopy, would.
+
+## Shape alone proves nothing.
+
+**The objection.** Non-living chemistry makes lifelike shapes. Silica-carbonate ["biomorphs"](https://doi.org/10.1126/science.1090163) curve, coil and form sheets like microfossils, and the [argument over the Apex chert](https://doi.org/10.1038/416076a) shows how hard even terrestrial cases are.
+
+**My answer.** Agreed: shape is weak evidence taken alone. The [Ladder of Life Detection](https://doi.org/10.1089/ast.2017.1773) treats it as one line of evidence to be weighed with others, and my case is cumulative: chemistry, shape, recurrence and setting. Brasier and colleagues set the right standard for ancient structures, that biology should not be accepted until non-biological origins have been exhausted. I do not claim that this point has been reached.
+
+**Still open.** For each Structure, the most plausible non-living process, named, and a demonstration of what it fails to reproduce.
+
+## You see what you want to see.
+
+**The objection.** The human eye finds faces in clouds. A gallery of striking images, chosen by the person who holds the hypothesis, is not a sample. Kirkpatrick, who found nummulites in rocks of every kind, is the warning.
+
+**My answer.** The risk is real, and I am not exempt from it. It is met by rules fixed before looking, counts that include the negatives, and independent judgement: crops of these forms mixed, unlabelled, with laboratory and terrestrial controls, and classified by petrologists and micropaleontologists.
+
+**Still open.** None of this has yet been done for this book.<!-- TODO(author): are you willing to submit a set of crops for blinded classification (Q-10)? -->
+
+## There was no time or place for such organisms.
+
+**The objection.** Chondrites are about four and a half billion years old, leftovers of the formation of the planets. The animals and protists these forms are compared with appear in Earth's rocks only within roughly the last billion years.
+
+**My answer.** The comparisons are of shape. They do not claim descent or kinship with any group on Earth, and where and when such organisms could have lived this book does not yet establish.
+
+**Still open.** A scenario: life on the parent body while it held water, transport from elsewhere, or debris from inhabited worlds. Each predicts different things, and none is demonstrated.<!-- TODO(author): which scenario do you favor (Q-5)? -->
+
+## Soft-bodied larvae would not fossilize.
+
+**The objection.** Several forms are compared with sponge larvae, which are mostly soft tissue.
+
+**My answer.** Delicate tissue can be preserved when minerals precipitate quickly: the Doushantuo Formation of China holds [three-dimensional cellular structures and embryo-like bodies in phosphate](https://doi.org/10.1038/35318), some 570 million years old. It takes a particular chemical setting, which would have to be shown for a meteorite.
+
+**Still open.** Measured sizes of the forms, so that they can be compared with larvae at the same scale, and evidence of what preserved them.<!-- TODO(author): give size ranges in micrometers for each form (Q-2, Q-7). -->
+
+## The old claims were answered in the 1880s.
+
+**The objection.** Rzehak and Vogt replied to Hahn and Weinland, and the question closed.
+
+**My answer.** In part. Vogt's mineralogy of the chondrules stands, and I accept it. But as the Summary records, his refutation applies to Hahn's reading of the ordinary chondrites and does not address the carbonaceous meteorites, and the communal test then proposed was never carried out. The revival from 1961 was contested in turn, over contamination and mineral look-alikes, as set out in the entries above.
+
+**Still open.** My claim is that some meteorites contain fossils, not that any particular nineteenth-century identification was right.
+
+## This book has not been peer-reviewed.
+
+**The objection.** The author has no institutional affiliation, and the work has not appeared in a reviewed journal of meteoritics.
+
+**My answer.** That is true. It is a reason to check the work, not a reason either to accept it or to dismiss it. The photographs are public, I license them under CC BY-NC-ND 4.0, and other sections of the same named meteorites can be examined by anyone who obtains them.
+
+**Still open.** Review by petrologists, and for each section a record of its classification, whether it is a fall or a find, and its supplier.<!-- TODO(author): supplier and provenance for each section (Q-6). Consider also stating in advance what would change your mind, for example: "If independent petrologists assign a form to a standard component, or blinded judges cannot separate a class from abiotic controls, I will withdraw that class." -->
 
 ---
 
