@@ -6,7 +6,7 @@
 
 | # | Session | Scope | Status |
 |---|---|---|---|
-| 1 | Setup and the first objections | This plan and PR; photograph access; literature on synthetic chondrules; A-3 and A-4; first draft of "Frequently raised Criticisms." | **in progress** |
+| 1 | Setup and the first objections | This plan and PR; photograph access; literature on synthetic chondrules; A-3 and A-4; first draft of "Frequently raised Criticisms." | **done** |
 | 2 | Image analysis I | Structures A–H: every cited photograph, with plane/cross-polarized pairs where they exist; new Appendix section | pending |
 | 3 | Image analysis II | Carbonaceous, non-carbonaceous and Appendix stones; fold the results back into "Frequently raised Criticisms." | pending |
 | 4 | Argument calibration | A-1, A-2, A-5 to A-16; the optical-behaviour statement at Test three (Q-1); specimen table (class, fall or find) | pending |
@@ -53,13 +53,27 @@ Requested for A-3 and A-4. **The answer is yes: such work exists, and it include
 
 **What this changes.** Test one and Test four in the Introduction said no photographs existed. Both are now scoped. More seriously, the image Test one challenges readers to reproduce (NWA 5930, Image 7) shows a rim around parallel olivine bars with dark material between them. My reading is that this is a **barred-olivine chondrule**, the texture Tsuchiyama et al. (2004) report reproducing. Also, its transverse lines run roughly parallel to one another, at right angles to the bars, not radially toward the dark patch as Structure A describes. This is one plane-light image at web resolution; session 2 examines the rest.
 
+## Session log
+
+### Session 1
+
+| Item | Status | Where in `full-text-english.md` |
+|---|---|---|
+| A-3 | Applied: universal scoped, experiments cited, lead image linked | Introduction, Test one |
+| A-4 | Applied: universal scoped, parent-body heating stated | Introduction, Test four |
+| "Frequently raised Criticisms." | First draft, 12 objections, written in your voice | After "The Additional Evidence"; TOC entries; one pointer sentence in the Introduction |
+| Structure A | TODO only; the description is unchanged until session 2 | Structure A |
+
+Not covered by any check here: the linked papers' figures (not viewed) and a petrologist's opinion.
+
 ## Questions for you
 
 1. Having compared Image 7 with Tsuchiyama et al. (2004), should it remain the lead example for Structure A?
 2. Which photograph shows the transverse structures aligned radially on the dark patch?
 3. Will you add the two missing photographs to the store?
+4. Does "Frequently raised Criticisms." concede only what you are prepared to concede?
 
-The other author questions (Q-1, Q-2, Q-4 to Q-10) are placed as TODO comments as each session reaches them.
+TODO comments in the manuscript also ask about blinded classification (Q-10), origin scenario (Q-5), sizes (Q-2, Q-7) and provenance (Q-6). The rest (Q-1, Q-4, Q-8, Q-9) are added as later sessions reach them.
 
 ## A note on archiving
 
