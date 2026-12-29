@@ -345,6 +345,12 @@
     - [Analysis of Structure H.](#analysis-of-structure-h)
     - [Structures C, D, F and G.](#structures-c-d-f-and-g)
     - [What these readings show.](#what-these-readings-show)
+  - [Image Analysis of Carbonaceous, Non-Carbonaceous and Appendix Stones.](#image-analysis-of-carbonaceous-non-carbonaceous-and-appendix-stones)
+    - [A count at fixed points.](#a-count-at-fixed-points)
+    - [Close-ups of the carbonaceous stones.](#close-ups-of-the-carbonaceous-stones)
+    - [Close-ups of the non-carbonaceous stones.](#close-ups-of-the-non-carbonaceous-stones)
+    - [Whole sections.](#whole-sections)
+    - [What the second set shows.](#what-the-second-set-shows)
   - [Video Resources.](#video-resources)
 
 ---
@@ -2232,6 +2238,8 @@ Single specimen found in the Northwest Africa 11344 Meteorite thin section. It a
 
 ## Carbonaceous Meteorites and their Fossils.
 
+An AI reading of the photographs cited here is given in the Appendix, under [Image Analysis of Carbonaceous, Non-Carbonaceous and Appendix Stones.](#image-analysis-of-carbonaceous-non-carbonaceous-and-appendix-stones)
+
 ### Kainsaz.
 
 [Link to the Flickr Album for the Kainsaz Meteorite Thin Section Images.](https://flic.kr/s/aHsmoJo3Gw)
@@ -2310,6 +2318,8 @@ In visible light Northwest Africa 5930 can be seen to contain numerous inclusion
 
 ## Non-Carbonaceous Meteorites and their Fossils.
 
+An AI reading of the photographs cited here is given in the Appendix, under [Image Analysis of Carbonaceous, Non-Carbonaceous and Appendix Stones.](#image-analysis-of-carbonaceous-non-carbonaceous-and-appendix-stones)
+
 ### Knyahinya.
 
 [Link to the Flickr Album for the Knyahinya Meteorite Thin Section Images.](https://flic.kr/s/aHBqjzz9zB)
@@ -2342,7 +2352,7 @@ The features observed in the thin section of the Moorabie meteorite are amazingl
 
 ### Northwest Africa 7302.
 
-[Link to Image of Northwest Africa 7302 Thin Section on Flickr.](https://flic.kr/p/2hWGYQd)
+[Link to Image of Northwest Africa 7302 Thin Section on Flickr.](https://flic.kr/p/2hWGYQd)<!-- TODO(author): your store files this stone under the Karoonda (CK) group, which is carbonaceous. Should the entry move to the carbonaceous list? -->
 
 Many radiolarians could be said to resemble impact spherules after a quick glance, however, the comparison is superficial. See this example of radiolarian chert as given in Kirkpatrick's _Nummulosphere Part 3_, [Plate 22: Figure A --- Section of Radiolarian Chert](https://cdn.solaranamnesis.com/RandolphKirkpatrick/Nummulosphere-Part3/Plate22-FigureA.png). And compare the entire matrix and inclusions of Northwest Africa 7302 with [Figure 7](https://archive.org/details/guidetofossilinv00brit/page/28/mode/1up) from "A Guide to the Fossil Invertebrate Animals in the Department of Geology and Palaeontology in the British Museum of Natural History," entitled "Radiolarian rock from the Lower Culm at Carzantic Quarry, near Launceston, Cornwall." After this comparison the evidence suggests organisms, in this similar to radiolarians.
 
@@ -2412,7 +2422,7 @@ The objections below are the ones most likely to be raised against the reading a
 
 **My answer.** For most chondrules the objection is right, and this book does not dispute it. A rounded body with a porphyritic, barred or radial texture is not by itself evidence of life. A reader will say the same of one of my own lead examples, [Image 7](https://flic.kr/p/2ja9cia) of Northwest Africa 5930, which has a rim around parallel bars. I have compared it with the figures of Tsuchiyama and colleagues (2004) and do not find it like them. Yet in cross-polarized light ([XPL HDR](https://flic.kr/p/2hAuX5U)) its rim and bars show the same grey, with black between the bars, as one crystal of barred olivine would, and that still has to be answered. The case has to rest on features that the standard textures do not account for, such as those listed under Structures A to H, and each has to be shown, not assumed.
 
-**Still open.** A census: every inclusion in a set of slides sorted into the standard chondrule types, calcium-aluminum-rich inclusions and other known components, with the remainder reported. Until then this objection stands for any form that fits a standard type.
+**Still open.** A census: every inclusion in a set of slides sorted into the standard chondrule types, calcium-aluminum-rich inclusions and other known components, with the remainder reported. A first, small [count at fixed points](#a-count-at-fixed-points), read by an AI from web copies, matched 31 of the 33 inclusion points it could judge to standard components, and could not judge 23 others. Until a petrologist's count says otherwise, this objection stands for any form that fits a standard type.<!-- TODO(author): do you accept this statement of the count? -->
 
 ## The forms sit inside bodies that were once molten.
 
@@ -2438,7 +2448,7 @@ Nor need life have been there before the melt. Once a lava cools, organisms can 
 
 **The objection.** Meteorites lie on the ground, sit for a century in museum drawers, and are cut with water and grit. One stone of the Orgueil fall was found to hold plant fragments, coal and a glue-like protein, apparently added accidentally or deliberately soon after 1864 ([Anders and colleagues, 1964](https://www.jstor.org/stable/1713934)).
 
-**My answer.** The affair is real, and every claim about Orgueil has to carry its provenance with it. Three things limit what contamination can explain. Something that lands on a slide answers polarized light differently from the mineral beneath it, which rules out much contamination at the bench, though not contamination of the stone before it was cut. The very low nitrogen that Hoover reports on freshly broken surfaces of Orgueil and related stones argues against recent biology, though it cannot exclude an ancient terrestrial contaminant, and it was not measured on my sections. And the forms I describe recur in independent stones prepared independently.
+**My answer.** The affair is real, and every claim about Orgueil has to carry its provenance with it. Three things limit what contamination can explain. A crystalline grain that lands on a slide would usually answer polarized light differently from the mineral beneath it, which rules out some contamination at the bench, though not contamination of the stone before it was cut. Glass, bubbles and opal, the silica of diatom shells, leave polarized light unchanged, so this test cannot exclude them. One form, in [Calama 005 Image 14](https://flic.kr/p/RBKqeb), has the outline of a diatom, and until [tested](#what-the-second-set-shows) it cannot be counted as evidence.<!-- TODO(author): can you focus through this form, and have it analyzed (Raman or electron microscope)? --> The very low nitrogen that Hoover reports on freshly broken surfaces of Orgueil and related stones argues against recent biology, though it cannot exclude an ancient terrestrial contaminant, and it was not measured on my sections. And the forms I describe recur in independent stones prepared independently.
 
 **Still open.** Many of the Northwest Africa stones are finds, which lay on the ground for an unknown time. The weight should fall on observed falls, such as Allende, Murchison, Moss, Kainsaz, Saratov and Knyahinya, and on forms enclosed in unfractured mineral rather than along cracks.
 
@@ -2708,6 +2718,94 @@ Not assessed. C, D and F cite only albums, which cannot be opened from here, and
 ### What these readings show.
 
 For the photographs read, the visible features do not require an organism: a standard chondrule texture accounts for those of Structures A, B and H, and in part for those of Structure E. This does not prove that no body is a replacement of one. Maps of composition and close-ups in fully crossed light could change any of these verdicts.
+
+## Image Analysis of Carbonaceous, Non-Carbonaceous and Appendix Stones.
+
+This section was also written by an AI model (GitHub Copilot, using Claude Sonnet 5.6) at the author's request, with the same rubric and the same limits as the section above. Treat its readings as a second opinion to be checked. It has two parts: a count at points fixed before the images for it were opened, and a reading of the photographs cited for the two lists of stones and in this Appendix.
+
+### A count at fixed points.
+
+The photographs cited in a book are chosen ones, and cannot show what is common. So one section each of six observed falls (Allende, Murchison, Moss, Kainsaz, Saratov and Knyahinya) was read at thirty points on a fixed grid, in plane and cross-polarized light. Points off the rock were dropped, not replaced. Every point is listed with its code in the editorial notes.
+
+| Stone | Points kept | Matrix | Chondrule texture | CAI or AOA | Single crystal or opaque grain | None of these | Cannot tell |
+|---|---|---|---|---|---|---|---|
+| Allende | 25 | 18 | 2 | 2 | 0 | 1 | 2 |
+| Murchison | 20 | 18 | 0 | 0 | 1 | 0 | 1 |
+| Moss | 30 | 22 | 6 | 0 | 0 | 0 | 2 |
+| Kainsaz | 29 | 23 | 0 | 0 | 1 | 0 | 5 |
+| Saratov | 22 | 7 | 7 | 0 | 2 | 0 | 6 |
+| Knyahinya | 18 | 0 | 5 | 0 | 5 | 1 | 7 |
+| **All** | **144** | **88** | **20** | **2** | **9** | **2** | **23** |
+
+CAI means calcium-aluminum-rich inclusion, and AOA amoeboid olivine aggregate. Of the 56 points that fell on an inclusion rather than on matrix, 33 could be judged: 31 matched a standard component and 2 matched none. Chondrule textures (porphyritic, barred, radial or granular) were hit 20 times. Even if every unjudged point were something new, the share outside standard components would be 25 of 56, less than half.
+
+Limits: the count is by area, so large bodies are hit more often; only one section of each stone was read; 23 inclusion points (41%) were too small, dim or altered to judge; very fine inclusions are hard to tell from matrix at this resolution; and the reader had earlier argued for standard textures. A second look by the same model, with the codes known, agreed with most of the 24 points coded as a chondrule texture, a CAI or AOA, or none of these. It doubted points #31, #35 and #103, and thought that the two unmatched ones, #112 and #144, might pass as a crystal and an aggregate. That is not an independent check.
+
+### Close-ups of the carbonaceous stones.
+
+Several of these show interference colors, as partly crossed polarizers give, but colors are not used as evidence unless a view is titled XPL. Only NWA 5930 Image 10 was compared with a cross-polarized photograph of its section.
+
+| Photograph | Visible | Closest standard component, and what is left over | Verdict |
+|---|---|---|---|
+| [Kainsaz Image 30](https://flic.kr/p/PU2LJB) | One crystal with round dark drops and curved glassy pockets | Olivine with metal drops and melt inclusions | Accounts for it |
+| [Kainsaz Image 33](https://flic.kr/p/2aTFGz7) | Cracked, stained crystal with round drops and capsule shapes | Olivine with drops and weathering veins; the capsules are probably inclusions or bubbles | Accounts for it |
+| [Kainsaz Image 43](https://flic.kr/p/QfsCUi) | Dozens of lobed rosettes with radial insides, crowded to one side of a clear grain | Metal, sulfide or alteration inclusions fit poorly; metal drops are usually smooth | Cannot tell |
+| [Moss Image 3](https://flic.kr/p/PWn2ak) | Clear fragment with cracks, dark patches and ringed dots | Olivine fragment with inclusions | Accounts for it |
+| [Moss Image 5](https://flic.kr/p/2cBn231) | Stubby and striped crystals with black drops | Porphyritic chondrule with metal | Accounts for it |
+| [Moss Image 14](https://flic.kr/p/2b8bKGo) | Cracked crystal with a ringed circle and a tadpole shape | Melt inclusion with a tail; the circle is probably a bubble | Accounts for it |
+| [Moss Image 15](https://flic.kr/p/2cv4gG4) | Rounded grain with teardrop pockets | Olivine with glass inclusions | Accounts for it |
+| [NWA 6445 Image 3](https://flic.kr/p/Q2spTM) | Irregular cluster of tiny crystals | AOA or fine-grained CAI | Accounts for it |
+| [Moss Image 6](https://flic.kr/p/2cBmZyE) | Thin chains of tiny grains around black areas | A fine-grained rim or aggregate is possible | Cannot tell |
+| [Moss Image 13](https://flic.kr/p/2dHfx38) | Dense field of tiny grains; no walls or cells can be made out | Fine-grained matrix | Accounts for it |
+| [NWA 6445 Image 12](https://flic.kr/p/2dMD2PP) | Grain with a curved band of dust inside a clearer edge | Relict "dusty" olivine with later overgrowth | Accounts for it |
+| [NWA 6445 Image 15](https://flic.kr/p/2dMCY2t) | Angular crystals in dark material | Porphyritic olivine | Accounts for it |
+| [NWA 6445 Image 7](https://flic.kr/p/2dH9nfL) | Worm-like dark lines beside a regular field of dots | Two minerals grown together (symplectite); needs a composition to confirm | Partly |
+| [NWA 8345 Images 3 to 5](https://flic.kr/p/Sr5XaQ) | Long parallel bars with dark dots between them | Barred olivine | Accounts for it |
+| [NWA 8345 Image 2](https://flic.kr/p/2cXYoC6) | Six-sided crystals in dark material, one with a curved pocket | Porphyritic olivine with a melt inclusion | Accounts for it |
+| [NWA 8345 Image 1](https://flic.kr/p/SdE9p5) | Oval body of very fine dark grains | A dark, fine-grained inclusion | Accounts for it |
+| [Calama 005 Image 8](https://flic.kr/p/2aYcany) | Crystal with a dark-filled bay and a ringed circle | Olivine with an opaque-filled embayment | Accounts for it |
+| [Calama 005 Image 12](https://flic.kr/p/2cDDDoU) | Cracked crystal with round black drops | Olivine with metal or sulfide | Accounts for it |
+| [Calama 005 Image 19](https://flic.kr/p/RBKWmq) | Two large circles with thick black rims | Gas bubbles in the mounting, not part of the stone | Accounts for it |
+| [Calama 005 Image 6](https://flic.kr/p/RBDrP7) | Grain packed with black drops | Olivine with metal or sulfide | Accounts for it |
+| [Calama 005 Image 14](https://flic.kr/p/RBKqeb) | A pointed spindle with a double wall and a central slit | None found; its shape matches a pennate diatom | Does not |
+| [Calama 005 XPL](https://flic.kr/p/2aXLh4u) | Colored grains, one patch reddish-pink | Fragments of a porphyritic body are likely, but the detail is too small | Cannot tell |
+| [Dar al Gani 1040 Images 2 and 3](https://flic.kr/p/2gnib9W) | Three sets of bars inside a thick rim | Barred olivine with rim | Accounts for it |
+| [Dar al Gani 1040 Image 1](https://flic.kr/p/2gnibrQ) | Dark clot, trails of black beads, a striped band along a crack | Olivine with healed or filled cracks | Accounts for it |
+| [NWA 5930 Image 2](https://flic.kr/p/2j9NERY) | Network of cracks and dot trails; a broad brown tube; a cross-banded rod | Weathering veins and inclusion trails; a pyroxene lath with cross-cracks for the rod. The tube may be a vein or an Earth filament | Partly |
+| [NWA 5930 Image 4](https://flic.kr/p/2j9SG6s) | Large grain with dot trails inside a fine rim | Chondrule with fine-grained rim | Accounts for it |
+| [NWA 5930 Image 1](https://flic.kr/p/2j8muLp) | A round body split in two, with matrix between | Broken chondrule: the edges match and the inner texture continues across the gap, as when a solid body cracks | Accounts for it |
+| [NWA 5930 Image 10](https://flic.kr/p/2jaaGgt) | Parallel bars with blue bands inside a rim | Barred olivine; in the [XPL HDR](https://flic.kr/p/2hAuX5U) photograph the bars light as one crystal. The blue is absent from the plane-light section photograph | Partly |
+
+### Close-ups of the non-carbonaceous stones.
+
+| Photograph | Visible | Closest standard component, and what is left over | Verdict |
+|---|---|---|---|
+| [Korra Korrabes Images 5 to 9](https://flic.kr/p/24Q1jx8) | Fanned, nearly parallel laths | Radial or barred pyroxene | Accounts for it |
+| [NWA 8773 Image 9](https://flic.kr/p/2kUN5fm) | Striped crystals in dark glass | Porphyritic chondrule | Accounts for it |
+| [NWA 8773 Image 10](https://flic.kr/p/2kUSDQG) | Forked, hollow-ended crystals | Skeletal crystals from quick cooling | Accounts for it |
+
+### Whole sections.
+
+The whole-section photographs cited in the two lists and in this Appendix were read at web resolution. That is enough to tell chondrules, inclusions and matrix apart, but not to test fine structure. These stand out:
+
+| Photograph | Feature | Closest standard component | Verdict |
+|---|---|---|---|
+| [NWA 7302](https://flic.kr/p/2hWGYQd) | Round bodies with dark rims in a fine matrix | Rimmed chondrules, some barred | Accounts for it |
+| [NWA 4723](https://flic.kr/p/2kqrW5j) | Greenish-blue circle at upper left | Barred olivine with rim, lighting as one crystal | Accounts for it |
+| [NWA 5910](https://flic.kr/p/2iaEDnS) | Large body in concentric zones with a dark center | Rimmed chondrule or inclusion of many crystals | Accounts for it |
+| [NWA 4216](https://flic.kr/p/2hisyF6) | Large dark mass, nearly black when crossed | A dark, very fine-grained inclusion is possible | Cannot tell |
+| NWA 7859, [plane](https://flic.kr/p/2iNgKaH) and [XPL](https://flic.kr/p/2iPD6xd) | The largest body, made of many interlocking crystals | A very large porphyritic chondrule | Accounts for it, if this is the structure meant |
+
+The annotated photograph of NWA 7859 is not among the copies available, so which bodies it marks is a guess.<!-- TODO(author): please add flic.kr/p/2oFDYmE to the store, or confirm that the large porphyritic body is the structure you call top-right. --> The other views show chondrules (some rimmed or joined), coarse clasts, lobate fine-grained inclusions like CAIs or AOAs, and matrix.
+
+### What the second set shows.
+
+Of the 31 close-ups, a standard component accounts for 24 and partly for 3; for 3 the reader cannot tell; and for one it does not. Two are worth testing:
+
+- **Calama 005 [Image 14](https://flic.kr/p/RBKqeb).** The spindle has the outline of a pennate diatom. The stone was found in the Atacama Desert, diatoms are common on Earth in water and dust, and their opal leaves polarized light unchanged, so crossed polarizers will not separate one from the crystal beneath. Until tested, contamination is the simplest explanation. Focusing through the section would show whether the form lies on the crystal or within it; Raman spectroscopy or electron microscope analysis, whether it is opal; and oxygen isotopes, where the silica formed.
+- **Kainsaz [Image 43](https://flic.kr/p/QfsCUi).** The lobed rosettes fit no component that the reader can name with confidence. Kainsaz is an observed fall. Their composition would show what they are.
+
+Neither shows that a chondrite holds fossils. Each is a place to look.
 
 ## Video Resources.
 

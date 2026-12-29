@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 1 | Setup and the first objections | This plan and PR; photograph access; literature on synthetic chondrules; A-3 and A-4; first draft of "Frequently raised Criticisms." | **done** |
 | 2 | Image analysis I | Structures A–H: every cited photograph, with plane/cross-polarized pairs where they exist; new Appendix section | **done** |
-| 3 | Image analysis II | Carbonaceous, non-carbonaceous and Appendix stones; fold the results back into "Frequently raised Criticisms." | pending |
+| 3 | Image analysis II | Carbonaceous, non-carbonaceous and Appendix stones; fold the results back into "Frequently raised Criticisms." | **done** |
 | 4 | Argument calibration | A-1, A-2, A-5 to A-16; the optical-behaviour statement at Test three (Q-1); specimen table (class, fall or find) | pending |
 | 5 | Mechanical and consistency fixes | T-table, G-7 to G-11, D-items, broken TOC anchor (X-2), self-reference (X-3), C-9 | pending |
 | 6 | Source check and close-out | V-items against your transcription repositories; final pass over the criticisms and Appendix | pending |
@@ -147,6 +147,21 @@ The two new sources for Structure E (radial pyroxene experiments; spherulite rev
 
 ### Session 3
 
+| Item | Status | Where in `full-text-english.md` |
+|---|---|---|
+| Census of six observed falls | Done | Appendix, "A count at fixed points." |
+| Carbonaceous, non-carbonaceous and Appendix photographs | Read: 31 close-ups and 32 section views | Appendix, "Image Analysis of Carbonaceous, Non-Carbonaceous and Appendix Stones."; TOC; pointers under the two lists |
+| "Frequently raised Criticisms." | Count added; a wrong optical claim corrected (below) | "These are chondrules"; "terrestrial contamination" |
+| NWA 7302 class | TODO only; not moved | Northwest Africa 7302 |
+
+#### Reply to your objection
+
+- You are right that "chondrule" says nothing about origin, and that one experiment reproduces one type. By "texture" the census means the arrangement of crystals and glass inside a body, not its outline; porphyritic and radial textures have their own experiments.
+- On the other 90%: the count does not bear that out. Of 56 inclusion points, 31 matched a standard component, 2 matched none and 23 could not be judged. Standard does not mean only the chondrule types: it includes refractory inclusions, single crystals and metal.
+- The count cannot say that no body is a fossil, and it was read by the side that argued against you. Please recheck any point.
+
+**Correction to "Frequently raised Criticisms."** Session 1 wrote that something landing on a slide answers polarized light differently from the mineral beneath it. That is wrong for opal (diatoms), glass and air bubbles. It matters here: [Calama 005 Image 14](https://flic.kr/p/RBKqeb) holds a form with the outline of a pennate diatom.
+
 #### Census results
 
 The first attempt at this session stopped on an unanswered approval prompt. The codes below are the ones it recorded, taken from its log; the point numbers were checked against the seed (180 of 180 match).
@@ -174,6 +189,10 @@ Every point, as column.row, number and code (X = dropped):
 
 **Departures from the rule.** Tighter squares (48 and 112 pixels) were also used to see what lay under a point. Bodies under about 30 pixels were marked U, a cut-off the rule did not set. Points were mixed and numbered at random, but a stone can often be recognized by its look, so the reading was not truly blind.
 
+**Second look.** After the recovery, the 24 points coded P, B, R, G, A or N were viewed again at 160 pixels by the same model with the codes known. Most held. Doubts: #31 may be radial or a single crystal; #35 and #103 may be too small or dim; #37 may be G rather than P; #112 may be a crystal and #144 an aggregate. The recorded codes are unchanged.
+
+**Not in the store:** the annotated NWA 7859 image (`2oFDYmE`), as before.
+
 ## Questions for you
 
 1. Given that the XPL HDR view shows the rim and bars sharing one grey, should Image 7 remain the lead example for Structure A?
@@ -183,6 +202,9 @@ Every point, as column.row, number and code (X = dropped):
 5. Did the AI pick the right objects for your NWA 3118 example (Structure A) and your blue specimen (Structure E)?
 6. How were NWA 2892 Images 3–7 lit? Can you photograph that body close up with the polarizers fully crossed?
 7. Which photographs show Structures C, D and F? Are the two Saratov candidates above right?
+8. Can you focus through the diatom-like form in Calama 005 Image 14, and have it analyzed (Raman or electron microscope)? Is it on the crystal or inside it?
+9. Can you photograph the rosettes in Kainsaz Image 43 at higher magnification, or have their composition measured?
+10. Is NWA 7302 a CK chondrite, as its store folder says? If so, should it move to the carbonaceous list?
 
 TODO comments in the manuscript also ask about blinded classification (Q-10), origin scenario (Q-5), sizes (Q-2, Q-7) and provenance (Q-6). The rest (Q-1, Q-4, Q-8, Q-9) are added as later sessions reach them.
 
