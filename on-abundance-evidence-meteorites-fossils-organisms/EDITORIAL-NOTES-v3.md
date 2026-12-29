@@ -25,6 +25,31 @@ For every image, in this order:
 
 The verdicts will be reported whichever way they fall. This is an AI reading web-resolution copies, not a petrologist at a microscope.
 
+### Census for session 3 (fixed and committed before any of these images was opened)
+
+**Why.** Your objection to session 2: "chondrule texture" is too vague, the standard types are rarely seen, and most inclusions are something else. The rubric above reads pictures you chose; it cannot say what is common. A count at points fixed in advance can.
+
+- **Sections:** the six observed falls already named under "The forms are terrestrial contamination": Allende, Murchison, Moss, Kainsaz, Saratov and Knyahinya. For each, the store's `hdr` (plane) and `xpl-hdr` (cross-polarized) pair; where there are several, the `hdr` file with the lowest Flickr ID and the `xpl-hdr` file of the same size that matches it.
+- **Points:** a grid of 6 columns × 5 rows, at x = (i + ½)·W/6 (i = 0…5) and y = (j + ½)·H/5 (j = 0…4). A point off the rock, in a hole or in an open crack is dropped, not replaced.
+- **Viewing:** a 160-pixel square around each point, plane and cross-polarized side by side, enlarged. A 320-pixel square if the body runs past it. Points from all six stones are mixed and numbered at random (Python `random.shuffle`, seed 2026) before reading.
+- **What is classed:** whatever lies under the exact point. "Texture" means the arrangement of crystals and glass inside a body, not its outline.
+
+| Code | Meaning |
+|---|---|
+| P | Porphyritic: distinct crystals standing in finer, glassy or dark material, inside one body |
+| B | Barred: parallel plates of one crystal with darker material between |
+| R | Radial: fibres or laths fanning from a point or a side |
+| C | Cryptocrystalline: a smooth-edged body, uniformly too fine to show grains |
+| G | Granular: small grains of similar size packed together in one body |
+| A | Calcium-aluminum-rich inclusion or amoeboid olivine aggregate |
+| F | A single crystal or mineral fragment |
+| O | Opaque grain (metal, sulfide or other) |
+| M | Fine matrix |
+| **N** | **None of these: the inside is visible but fits no line above** |
+| U | Cannot tell: too small, too blurred or too altered |
+
+**Reporting.** Every point is listed with its code, per stone and in total, whichever way it falls. N and U are reported separately. Counts are by area, since large bodies are hit more often. The classifier is the AI that argued for standard textures, so each point is listed for you or a petrologist to recheck.
+
 ## Access to the photographs
 
 - Flickr does not resolve from the AI's environment, so you do **not** need to upload anything: `solaranamnesis/solaranamnesis-store` (store.solaranamnesis.com) already holds web copies.
