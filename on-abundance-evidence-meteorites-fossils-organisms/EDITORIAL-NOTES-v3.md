@@ -145,6 +145,35 @@ Also fixed in the Kirkpatrick entry: 1600° C is the melting point he gives for 
 
 The two new sources for Structure E (radial pyroxene experiments; spherulite review) were checked through web search results only.
 
+### Session 3
+
+#### Census results
+
+The first attempt at this session stopped on an unanswered approval prompt. The codes below are the ones it recorded, taken from its log; the point numbers were checked against the seed (180 of 180 match).
+
+| Stone | Kept | P | B | R | C | G | A | F | O | M | N | U | Dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Allende | 25 | 1 | 0 | 0 | 0 | 1 | 2 | 0 | 0 | 18 | 1 | 2 | 5 |
+| Murchison | 20 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 18 | 0 | 1 | 10 |
+| Moss | 30 | 4 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 22 | 0 | 2 | 0 |
+| Kainsaz | 29 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 23 | 0 | 5 | 1 |
+| Saratov | 22 | 7 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 7 | 0 | 6 | 8 |
+| Knyahinya | 18 | 0 | 1 | 3 | 0 | 1 | 0 | 3 | 2 | 0 | 1 | 7 | 12 |
+| **All** | **144** | **12** | **1** | **3** | **0** | **4** | **2** | **7** | **2** | **88** | **2** | **23** | **36** |
+
+Photographs used (plane, cross-polarized): Allende [1](https://flic.kr/p/2hWhixp), [2](https://flic.kr/p/2hWgg1M); Murchison [1](https://flic.kr/p/2hwbc92), [2](https://flic.kr/p/2hwbc4n); Moss [1](https://flic.kr/p/2hLHeTK), [2](https://flic.kr/p/2hLExoH); Kainsaz [1](https://flic.kr/p/2hQ4sqX), [2](https://flic.kr/p/2hPZS6G); Saratov [1](https://flic.kr/p/2hGxqrp), [2](https://flic.kr/p/2hGB8ar); Knyahinya [1](https://flic.kr/p/2hnmLBo), [2](https://flic.kr/p/2hnnvVJ).
+
+Every point, as column.row, number and code (X = dropped):
+
+- **Allende:** 1.1 #163 X, 1.2 #073 M, 1.3 #156 A, 1.4 #108 U, 1.5 #072 X, 2.1 #013 M, 2.2 #136 M, 2.3 #021 M, 2.4 #017 M, 2.5 #033 X, 3.1 #012 U, 3.2 #043 M, 3.3 #035 P, 3.4 #099 M, 3.5 #027 M, 4.1 #091 M, 4.2 #104 G, 4.3 #039 A, 4.4 #094 M, 4.5 #146 M, 5.1 #161 M, 5.2 #002 M, 5.3 #144 N, 5.4 #131 M, 5.5 #018 M, 6.1 #158 X, 6.2 #175 X, 6.3 #057 M, 6.4 #160 M, 6.5 #128 M
+- **Murchison:** 1.1 #180 X, 1.2 #059 X, 1.3 #085 X, 1.4 #116 M, 1.5 #074 X, 2.1 #056 M, 2.2 #138 M, 2.3 #075 M, 2.4 #025 M, 2.5 #082 X, 3.1 #028 M, 3.2 #014 M, 3.3 #055 M, 3.4 #032 M, 3.5 #048 M, 4.1 #047 M, 4.2 #067 M, 4.3 #003 M, 4.4 #044 M, 4.5 #061 U, 5.1 #119 X, 5.2 #083 M, 5.3 #060 M, 5.4 #153 M, 5.5 #127 X, 6.1 #077 X, 6.2 #042 F, 6.3 #174 X, 6.4 #089 M, 6.5 #026 X
+- **Moss:** 1.1 #095 M, 1.2 #164 G, 1.3 #120 M, 1.4 #051 M, 1.5 #151 M, 2.1 #111 M, 2.2 #110 M, 2.3 #117 U, 2.4 #011 M, 2.5 #086 M, 3.1 #081 M, 3.2 #084 M, 3.3 #113 P, 3.4 #159 M, 3.5 #141 M, 4.1 #066 M, 4.2 #122 M, 4.3 #058 M, 4.4 #046 M, 4.5 #137 M, 5.1 #154 M, 5.2 #179 G, 5.3 #078 M, 5.4 #040 M, 5.5 #062 P, 6.1 #100 P, 6.2 #088 M, 6.3 #145 U, 6.4 #070 P, 6.5 #150 M
+- **Kainsaz:** 1.1 #102 M, 1.2 #149 M, 1.3 #079 U, 1.4 #134 U, 1.5 #135 X, 2.1 #016 M, 2.2 #148 M, 2.3 #063 F, 2.4 #105 M, 2.5 #038 M, 3.1 #069 M, 3.2 #152 U, 3.3 #130 M, 3.4 #109 M, 3.5 #001 M, 4.1 #049 M, 4.2 #004 M, 4.3 #170 M, 4.4 #132 M, 4.5 #101 M, 5.1 #123 M, 5.2 #093 M, 5.3 #165 M, 5.4 #029 M, 5.5 #045 M, 6.1 #157 M, 6.2 #064 U, 6.3 #139 M, 6.4 #133 M, 6.5 #068 U
+- **Saratov:** 1.1 #019 X, 1.2 #022 X, 1.3 #006 P, 1.4 #008 M, 1.5 #050 X, 2.1 #167 P, 2.2 #096 U, 2.3 #129 U, 2.4 #178 P, 2.5 #125 X, 3.1 #037 P, 3.2 #177 M, 3.3 #031 P, 3.4 #053 M, 3.5 #087 X, 4.1 #103 P, 4.2 #097 M, 4.3 #142 M, 4.4 #118 U, 4.5 #107 F, 5.1 #168 X, 5.2 #015 U, 5.3 #171 U, 5.4 #005 M, 5.5 #036 P, 6.1 #071 X, 6.2 #169 X, 6.3 #124 F, 6.4 #098 U, 6.5 #023 M
+- **Knyahinya:** 1.1 #166 X, 1.2 #010 X, 1.3 #114 X, 1.4 #173 O, 1.5 #080 X, 2.1 #054 X, 2.2 #065 X, 2.3 #162 U, 2.4 #140 F, 2.5 #172 X, 3.1 #052 B, 3.2 #076 G, 3.3 #030 U, 3.4 #112 N, 3.5 #121 X, 4.1 #176 R, 4.2 #155 R, 4.3 #024 U, 4.4 #115 U, 4.5 #020 X, 5.1 #143 X, 5.2 #106 O, 5.3 #090 F, 5.4 #009 F, 5.5 #034 U, 6.1 #126 X, 6.2 #147 R, 6.3 #092 U, 6.4 #007 U, 6.5 #041 X
+
+**Departures from the rule.** Tighter squares (48 and 112 pixels) were also used to see what lay under a point. Bodies under about 30 pixels were marked U, a cut-off the rule did not set. Points were mixed and numbered at random, but a stone can often be recognized by its look, so the reading was not truly blind.
+
 ## Questions for you
 
 1. Given that the XPL HDR view shows the rim and bars sharing one grey, should Image 7 remain the lead example for Structure A?
