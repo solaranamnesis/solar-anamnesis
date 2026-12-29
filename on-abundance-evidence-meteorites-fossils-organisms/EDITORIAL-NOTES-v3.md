@@ -95,7 +95,7 @@ The zoomable gallery on `cdn.solaranamnesis.com` does not resolve from the AI's 
 - I found no published report of diatoms surviving inside a lava. Van Eaton et al. (2013), _Geology_ 41, found them in volcanic ash from an eruption through a lake.
 - Barred olivine implies essentially complete melting, so the point does little for the Image 7 object.
 
-Also fixed in the Kirkpatrick entry: 1600° C is the melting point he gives for silica, not a temperature just above it.
+Also fixed in the Kirkpatrick entry: 1600° C is the melting point he gives for silica, not a temperature just above it. This closes that part of the open Kirkpatrick item under "Not yet applied" in `EDITORIAL-NOTES.md`. The new sources in this section were checked through web search results only; the papers themselves were not opened.
 
 ## Questions for you
 
