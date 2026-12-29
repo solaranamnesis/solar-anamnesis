@@ -338,6 +338,13 @@
     - [Northwest Africa 12009.](#northwest-africa-12009)
     - [Northwest Africa 5205.](#northwest-africa-5205)
     - [Northwest Africa 4216.](#northwest-africa-4216)
+  - [Image Analysis of Structures A to H.](#image-analysis-of-structures-a-to-h)
+    - [Analysis of Structure A.](#analysis-of-structure-a)
+    - [Analysis of Structure B.](#analysis-of-structure-b)
+    - [Analysis of Structure E.](#analysis-of-structure-e)
+    - [Analysis of Structure H.](#analysis-of-structure-h)
+    - [Structures C, D, F and G.](#structures-c-d-f-and-g)
+    - [What these readings show.](#what-these-readings-show)
   - [Video Resources.](#video-resources)
 
 ---
@@ -2169,6 +2176,8 @@ The first part of this section presents some newly discovered individual specime
 
 ## On some newly discovered Structures that are possibly Fossil Specimens.
 
+An AI reading of the photographs cited for these Structures is given in the Appendix, under [Image Analysis of Structures A to H.](#image-analysis-of-structures-a-to-h)
+
 ### Structure A.
 
 https://flic.kr/s/aHsmGQBSBE
@@ -2197,7 +2206,7 @@ Circular structures which have intricate mesh-like interiors with various struct
 
 https://flic.kr/s/aHsmSjWMBi
 
-This structure is identified from Hahn's Table 1: Figure 4 from the Knyahinya Meteorite, which was classed under the corals. This represents the **strongest visual continuity with 19th-century claims** --- same coloration, similar morphology. In visible light in thin sections, the interior structure has a strikingly smalt blue color, as mentioned by Hahn and Weinland. The outer structure is a light brown; it has fine structural details. Not circular, elliptical in overall shape with irregular profile in thin section. The smalt blue interior is criss-crossed by very fine and long extensions which appear to be like tubes, all aligned with each other. These sometimes curve smoothly and even cases where they curve 90 to 180 degrees. The 90-180 degree curvature of extensions **argues against simple crystal growth**, which typically follows lattice-determined angles. This appears nearly identical to the coral cross section presented by Vogt as the example of coral cross sections. See Vogt's Figure 1, the overall profile is almost a perfect match! Section _c_ in Vogt's Figure 1 corresponds with the smalt blue colored region in the one displayed in the Northwest Africa 2892 Meteorite thin section. Based on this, I would also agree with this classification for now, placing it in a category of organisms similar to terrestrial corals. See the specimen in the Northwest Africa 2892 Meteorite Album.
+This structure is identified from Hahn's Table 1: Figure 4 from the Knyahinya Meteorite, which was classed under the corals. This represents the **strongest visual continuity with 19th-century claims** --- same coloration, similar morphology. In visible light in thin sections, the interior structure has a strikingly smalt blue color, as mentioned by Hahn and Weinland. The outer structure is a light brown; it has fine structural details. Not circular, elliptical in overall shape with irregular profile in thin section. The smalt blue interior is criss-crossed by very fine and long extensions which appear to be like tubes, all aligned with each other. These sometimes curve smoothly and even cases where they curve 90 to 180 degrees. The 90-180 degree curvature of extensions **argues against simple crystal growth**, which typically follows lattice-determined angles.<!-- TODO(author): fast crystal growth from a melt or glass can also produce curved, branching fibres (spherulites, https://doi.org/10.1021/cr200297f). Keep this argument? See "Analysis of Structure E" in the Appendix. --> This appears nearly identical to the coral cross section presented by Vogt as the example of coral cross sections. See Vogt's Figure 1, the overall profile is almost a perfect match! Section _c_ in Vogt's Figure 1 corresponds with the smalt blue colored region in the one displayed in the Northwest Africa 2892 Meteorite thin section. Based on this, I would also agree with this classification for now, placing it in a category of organisms similar to terrestrial corals. See the specimen in the Northwest Africa 2892 Meteorite Album.
 
 ### Structure F.
 
@@ -2626,6 +2635,79 @@ A cross-polarized light version of this thin section can also be seen in gigapix
 [Northwest Africa 4216 Thin Section, visible light.](https://flic.kr/p/2hisyF6)
 
 [Northwest Africa 4216 Thin Section, cross-polarized light.](https://flic.kr/p/2hisytC)
+
+## Image Analysis of Structures A to H.
+
+This section was written by an AI model (GitHub Copilot, using Claude Sonnet 5.6) at the author's request, not by the author or by a petrologist. It reads web-resolution copies of the author's photographs on a screen. It cannot turn a microscope stage, measure an optical property or analyze a composition. Treat its readings as a second opinion to be checked.
+
+Each photograph was read by one rubric, set down in the editorial notes before this reading: what is visible; the closest standard component of chondritic meteorites and how well it fits; what that component leaves unexplained; behaviour in cross-polarized light, where a paired view exists; and a verdict (the standard texture _accounts for it_, accounts for it _partly_, _does not_, or the reader _cannot tell_ at this resolution). A view counts as cross-polarized only if it is titled XPL. Each object was found in the XPL photograph of its section by matching images; it is much smaller there than in the close-ups, and only one stage position was photographed.
+
+| Structure | Photographs read | Closest standard texture | Verdict |
+|---|---|---|---|
+| A | NWA 5930 Image 7; a body in NWA 3118 | Barred olivine with rim | Accounts for it |
+| B | NWA 2892 Images 1 and 2 | Porphyritic olivine with glass between the grains | Accounts for it |
+| E | NWA 2892 Images 3 to 7 | Radial (fibrous) pyroxene | Partly |
+| H | NWA 11344 Images 8 to 12 | Barred olivine | Accounts for it |
+| C, D, F, G | None | --- | Not assessed |
+
+### Analysis of Structure A.
+
+**NWA 5930 [Image 7](https://flic.kr/p/2ja9cia),** with the section's [XPL HDR](https://flic.kr/p/2hAuX5U) photograph.
+
+- _Visible:_ a rounded body with a clear rim; inside, parallel clear bars separated by dark material and crossed by fine short lines; one large, rounded opaque patch cuts through the rim from outside.
+- _Closest standard:_ a barred-olivine chondrule with its rim. Close fit.
+- _Left unexplained:_ the opaque patch looks like a metal or sulfide grain, or a lump of matrix; which cannot be told here. The fine lines run parallel to one another and do not converge on the patch, and the bars neither bend toward it nor radiate from it.
+- _Cross-polarized:_ rim and bars show the same grey, with black between, as one crystal would. Low-calcium pyroxene can also look grey, so one view does not settle the mineral.
+- _Verdict:_ the standard texture accounts for it.
+
+**The body in [NWA 3118](https://flic.kr/p/2kiAGEN),** taken here to be the rimmed, barred body with a dark notch near the left edge, a little below the middle (please confirm).
+
+- _Visible:_ a rim, horizontal bars and a notch at the top. It is only about 90 pixels across, so finer features cannot be checked.
+- _Closest standard:_ barred olivine with rim.
+- _Left unexplained:_ nothing visible at this size.
+- _Cross-polarized:_ in the [XPL HDR](https://flic.kr/p/2i8EoQy) photograph of the section, rim and bars are uniformly dim together, as one crystal near its dark position would be.
+- _Verdict:_ the standard texture accounts for it.
+
+The close-up cited for the transverse structures (flic.kr/p/2pxtymZ) is not among the copies available. In a related close-up, [NWA 5930 Image 13](https://flic.kr/p/2ja9pbC), the fine lines run parallel to one another, not radially.
+
+### Analysis of Structure B.
+
+**NWA 2892 [Image 1](https://flic.kr/p/2k4Fqyu) and [Image 2](https://flic.kr/p/2k4Fqw5).**
+
+- _Visible:_ an oval body with a dark outer rim; rounded and elongate clear grains separated by bands of brown, translucent material that holds very fine, roughly parallel streaks and a few tiny angular crystals.
+- _Closest standard:_ a porphyritic olivine chondrule whose glass holds small quench crystals. Good fit. The bands follow the boundaries between grains.
+- _Left unexplained:_ nothing that can be separated at this resolution. No rod with a smooth wall or a central canal, as a sponge spicule would have, can be made out among the streaks.
+- _Cross-polarized:_ in the [XPL HDR](https://flic.kr/p/2hqAsnP) photograph the grains show many colors, so this is many crystals; several long central grains share a red-brown color.
+- _Verdict:_ the standard texture accounts for it.
+
+### Analysis of Structure E.
+
+The specimen is taken here to be the body with the blue interior in NWA 2892 [Images 3 to 7](https://flic.kr/p/2k9vFgf) (please confirm).
+
+- _Visible:_ an irregular rounded body with a broad brown outer zone; inside, sectors of very fine, closely spaced parallel rods with short cross-breaks, curving near the margin.
+- _Closest standard:_ a radial (fibrous) pyroxene chondrule. Such textures have been [reproduced in experiments](https://doi.org/10.3847/1538-4357/ad09e7), and crystals growing quickly from a melt or glass can branch into curved, fan-like bundles ([spherulites](https://doi.org/10.1021/cr200297f)). Curvature alone therefore does not argue against crystal growth.
+- _Left unexplained:_ the smalt blue. The same area looks grey, not blue, in the [gigapixel photograph](https://flic.kr/p/2k69NNy) of the section; the difference may come from lighting, processing or partly crossed polarizers. The mineral cannot be identified from these images.
+- _Cross-polarized:_ in the XPL HDR photograph, part of the lined area shows blue to green colors while the brown zone stays dark. The single rods cannot be resolved.
+- _Verdict:_ partly.
+- _What would decide it:_ a close-up with the polarizers fully crossed. Rods that ran unbroken across areas of different color would count against ordinary crystal growth.
+
+### Analysis of Structure H.
+
+**NWA 11344 [Images 8 to 10](https://flic.kr/p/2hdewe9) and [Images 11 and 12](https://flic.kr/p/2hdewhL).**
+
+- _Visible:_ an elliptical body with a thin rim and several sets of parallel clear bars meeting at angles in dark material; the bars are crossed by irregular fine cracks, and thin pale needles lie in the dark material.
+- _Closest standard:_ a barred-olivine chondrule with more than one set of bars. Good fit.
+- _Left unexplained:_ nothing that can be separated at this resolution. The needles look like the small quench crystals that form between bars; whether any are spines of another kind cannot be told.
+- _Cross-polarized:_ in the [XPL HDR](https://flic.kr/p/2i9feLZ) photograph the lit bars of different sets show similar blue-green colors, and much of the rest is nearly dark.
+- _Verdict:_ the standard texture accounts for it.
+
+### Structures C, D, F and G.
+
+Not assessed. C, D and F cite only albums, which cannot be opened from here, and the annotated image cited for G is not among the copies available. A link to one photograph for each would let them be read in the same way. Small circles with spoke-like segments in cross-polarized light, as described for F, are also how some radial chondrules look, so that is the first thing to rule out.
+
+### What these readings show.
+
+For the photographs read, the visible features do not require an organism: a standard chondrule texture accounts for those of Structures A, B and H, and in part for those of Structure E. This does not prove that no body is a replacement of one. Maps of composition and close-ups in fully crossed light could change any of these verdicts.
 
 ## Video Resources.
 

@@ -7,7 +7,7 @@
 | # | Session | Scope | Status |
 |---|---|---|---|
 | 1 | Setup and the first objections | This plan and PR; photograph access; literature on synthetic chondrules; A-3 and A-4; first draft of "Frequently raised Criticisms." | **done** |
-| 2 | Image analysis I | Structures A–H: every cited photograph, with plane/cross-polarized pairs where they exist; new Appendix section | pending |
+| 2 | Image analysis I | Structures A–H: every cited photograph, with plane/cross-polarized pairs where they exist; new Appendix section | **done** |
 | 3 | Image analysis II | Carbonaceous, non-carbonaceous and Appendix stones; fold the results back into "Frequently raised Criticisms." | pending |
 | 4 | Argument calibration | A-1, A-2, A-5 to A-16; the optical-behaviour statement at Test three (Q-1); specimen table (class, fall or find) | pending |
 | 5 | Mechanical and consistency fixes | T-table, G-7 to G-11, D-items, broken TOC anchor (X-2), self-reference (X-3), C-9 | pending |
@@ -99,13 +99,36 @@ Also fixed in the Kirkpatrick entry: 1600° C is the melting point he gives for 
 
 **Follow-up.** You found no report of diatoms inside lava either, so the manuscript now says that none is known to me. You pointed to a [dino-world.com page](https://dino-world.com/how-fossils-form-inside-lava-flows-4-33035/) about fossils in lava. It does not load from here. The passage you quoted speaks of chemical fossils; the abstract I found for Peckmann et al. (2008) reports mineralized filaments in vesicles. The manuscript cites the research itself rather than the web page. These organisms moved into rock that had already cooled, so they support a late-arrival reading, not survival through a melt.
 
+### Session 2
+
+| Item | Status | Where in `full-text-english.md` |
+|---|---|---|
+| Image analysis, Structures A, B, E, H | Read. A, B and H: a standard chondrule texture accounts for the photographs. E: partly | Appendix, "Image Analysis of Structures A to H."; TOC; pointer under the Structures heading |
+| Structures C, D, F, G | Not assessed: album links only, or the cited image is missing | Same section |
+| Structure E curvature argument | TODO added; your sentence is unchanged | Structure E |
+
+**How views were paired.** Objects were located in the XPL HDR mosaics by image matching and each match used was checked by eye. NWA 5930 Images 1, 2, 4 and 12 could not be placed reliably; they belong to session 3.
+
+**Bottom line.** Nothing read so far requires an explanation outside the standard chondrule textures. The one loose end is Structure E: its blue color, which wider photographs of the same body show as grey, and its unidentified mineral. This counts against the descriptions as they stand, but does not prove that no body is a replaced organism.
+
+**Missing from the store:** `2pxtymZ` (transverse structures, A and B), `2mFYo3w` (Structure G annotated; session 1 did not list it) and `2oFDYmE` (NWA 7859 annotated, session 3).
+
+**Possible photographs for C and D** (not assessed; please confirm or replace):
+
+- C: Saratov [Image 11](https://flic.kr/p/2jebowU), nested rings.
+- D: Saratov [Image 8](https://flic.kr/p/2fwwu7g), opaque patches around the margin.
+
+The two new sources for Structure E (radial pyroxene experiments; spherulite review) were checked through web search results only.
+
 ## Questions for you
 
 1. Given that the XPL HDR view shows the rim and bars sharing one grey, should Image 7 remain the lead example for Structure A?
 2. Which photograph shows the transverse structures aligned radially on the dark patch?
-3. Will you add the two missing photographs to the store?
+3. Will you add the missing photographs to the store (`2pxtymZ`, `2mFYo3w`, `2oFDYmE`)?
 4. Does "Frequently raised Criticisms." concede only what you are prepared to concede?
-5. Which report do you have of diatoms surviving a lava?
+5. Did the AI pick the right objects for your NWA 3118 example (Structure A) and your blue specimen (Structure E)?
+6. How were NWA 2892 Images 3–7 lit? Can you photograph that body close up with the polarizers fully crossed?
+7. Which photographs show Structures C, D and F? Are the two Saratov candidates above right?
 
 TODO comments in the manuscript also ask about blinded classification (Q-10), origin scenario (Q-5), sizes (Q-2, Q-7) and provenance (Q-6). The rest (Q-1, Q-4, Q-8, Q-9) are added as later sessions reach them.
 
