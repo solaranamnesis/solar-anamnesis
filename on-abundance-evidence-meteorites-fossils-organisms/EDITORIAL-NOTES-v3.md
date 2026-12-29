@@ -1,0 +1,66 @@
+# Editorial Notes, v3
+
+*Response to `EDITORIAL-RESPONSE.md`. Work is split into sessions of about 30 minutes and tracked in one pull request. Findings and IDs (`A-`, `Q-`, `T-`, `V-` …) refer to `EDITORIAL-NOTES.md`. Questions only you can answer are HTML comments in the manuscript that start `<!-- TODO(author):`.*
+
+## Plan
+
+| # | Session | Scope | Status |
+|---|---|---|---|
+| 1 | Setup and the first objections | This plan and PR; photograph access; literature on synthetic chondrules; A-3 and A-4; first draft of "Frequently raised Criticisms." | **in progress** |
+| 2 | Image analysis I | Structures A–H: every cited photograph, with plane/cross-polarized pairs where they exist; new Appendix section | pending |
+| 3 | Image analysis II | Carbonaceous, non-carbonaceous and Appendix stones; fold the results back into "Frequently raised Criticisms." | pending |
+| 4 | Argument calibration | A-1, A-2, A-5 to A-16; the optical-behaviour statement at Test three (Q-1); specimen table (class, fall or find) | pending |
+| 5 | Mechanical and consistency fixes | T-table, G-7 to G-11, D-items, broken TOC anchor (X-2), self-reference (X-3), C-9 | pending |
+| 6 | Source check and close-out | V-items against your transcription repositories; final pass over the criticisms and Appendix | pending |
+
+### Rubric for sessions 2 and 3 (fixed before looking)
+
+For every image, in this order:
+
+1. **Description** of what is visible, without interpretation.
+2. **Closest standard component** (chondrule type PO, PP, POP, BO, RP, GOP, C or M; CAI; AOA; metal or sulfide; matrix; fracture; alteration vein) and how well it fits.
+3. **Residual:** features that component does not account for.
+4. **Cross-polarized behaviour,** if a paired view exists.
+5. **Verdict:** standard texture accounts for it · partly · does not · cannot tell at this resolution.
+
+The verdicts will be reported whichever way they fall. This is an AI reading web-resolution copies, not a petrologist at a microscope.
+
+## Access to the photographs
+
+- Flickr does not resolve from the AI's environment, so you do **not** need to upload anything: `solaranamnesis/solaranamnesis-store` (store.solaranamnesis.com) already holds web copies.
+- A `flic.kr/p/` code is the base58 form of the Flickr photo ID, and the store filenames contain that ID. Of the manuscript's 89 photo links, 85 match a store file.
+- Not found: `53521086473` ("transverse structures", cited in Structures A and B) and `52957293510` ("annotated version"). The fourth miss is the third-party fusulinid figure. **If you want the first two analysed, please add them to the store.**
+- Album links (`flic.kr/s/…`) cannot be expanded from here; albums will be matched by stone name.
+- Images are read into a temporary folder and are not copied into this repository.
+
+## Published photographs of synthetic chondrule textures
+
+Requested for A-3 and A-4. **The answer is yes: such work exists, and it includes the barred-olivine texture with an outer rim.** Titles, venues and abstract claims were checked through web search; the figures were **not** viewed, so please look at them yourself. ★ = read first.
+
+| Reference | What the authors report producing |
+|---|---|
+| Nelson, Blander, Skaggs & Keil (1972), "Use of a CO₂ laser to prepare chondrule-like spherules…", _Earth Planet. Sci. Lett._ 14. [doi](https://doi.org/10.1016/0012-821X(72)90133-1) | Chondrule-like spherules from laser-melted, free-falling droplets (enstatite, forsterite and other mixtures) |
+| Tsuchiyama, Nagahara & Kushiro (1980), "Experimental reproduction of textures of chondrules", _Earth Planet. Sci. Lett._ 48. [doi](https://doi.org/10.1016/0012-821X(80)90178-8) | Chondrule textures from melts of three compositions cooled at 1 atm |
+| Lofgren & Russell (1986), _Geochim. Cosmochim. Acta_ 50. [doi](https://doi.org/10.1016/0016-7037(86)90133-X) | Porphyritic and radial pyroxene textures |
+| Lofgren (1989), _Geochim. Cosmochim. Acta_ 53. [record](https://www.osti.gov/biblio/5023190) | "The full range" of porphyritic olivine textures, compared with natural ones |
+| Lofgren & Lanier (1990), _Geochim. Cosmochim. Acta_ 54. [doi](https://doi.org/10.1016/0016-7037(90)90303-3) | Barred-olivine textures |
+| Tsukamoto, Li, Kobatake & Maki (2001), _J. Jpn. Soc. Microgravity Appl._ 18(3), 190 (in Japanese). [J-STAGE](https://www.jstage.jst.go.jp/article/jasma/18/3/18_190/_article/-char/ja/) | ★ Rim-plus-bar double structure from a levitated droplet, with a figure |
+| Tsuchiyama, Osada, Nakano & Uesugi (2004), "Experimental reproduction of classic barred olivine chondrules", _Geochim. Cosmochim. Acta_ 68. [doi](https://doi.org/10.1016/S0016-7037%2803%2900448-4) | ★ **Classic barred olivine with an olivine rim**, including the crystallographic orientation of the bars |
+| Nagashima et al. (2006), "Reproduction of chondrules from levitated, hypercooled melts", _J. Cryst. Growth_ 293. [doi](https://doi.org/10.1016/j.jcrysgro.2006.01.064) | Radial texture of enstatite chondrules, without a container |
+| Koch et al. (2021), "Formation of chondrule analogs aboard the International Space Station", _Meteorit. Planet. Sci._ [doi](https://doi.org/10.1111/maps.13731) | Melt spherules made by arc discharge in microgravity |
+| Hewins, Connolly, Lofgren & Libourel (2005), "Experimental constraints on chondrule formation", _ASP Conf. Ser._ 341, 286. [ADS](https://adsabs.harvard.edu/pdf/2005ASPC..341..286H) | ★ Illustrated review; the best single starting point |
+| Fouqué & Michel-Lévy (1882), _Synthèse des minéraux et des roches_. [archive.org](https://archive.org/details/synthsedesminra01lvgoog) | 19th-century fusion synthesis of a meteorite texture (plates not inspected) |
+
+**What this changes.** Test one and Test four in the Introduction said no photographs existed. Both are now scoped. More seriously, the image Test one challenges readers to reproduce (NWA 5930, Image 7) shows a rim around parallel olivine bars with dark material between them. My reading is that this is a **barred-olivine chondrule**, the texture Tsuchiyama et al. (2004) report reproducing. Also, its transverse lines run roughly parallel to one another, at right angles to the bars, not radially toward the dark patch as Structure A describes. This is one plane-light image at web resolution; session 2 examines the rest.
+
+## Questions for you
+
+1. Having compared Image 7 with Tsuchiyama et al. (2004), should it remain the lead example for Structure A?
+2. Which photograph shows the transverse structures aligned radially on the dark patch?
+3. Will you add the two missing photographs to the store?
+
+The other author questions (Q-1, Q-2, Q-4 to Q-10) are placed as TODO comments as each session reaches them.
+
+## A note on archiving
+
+You wrote that the recommended platforms require giving up your license. Zenodo lets the depositor [choose the license](https://help.zenodo.org/docs/deposit/describe-records/licenses/) from the SPDX list, which includes the CC BY-NC-ND 4.0 you already use. It is your decision; nothing in this plan depends on it.
