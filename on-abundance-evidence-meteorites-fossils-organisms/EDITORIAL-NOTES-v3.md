@@ -193,6 +193,10 @@ Every point, as column.row, number and code (X = dropped):
 
 **Not in the store:** the annotated NWA 7859 image (`2oFDYmE`), as before.
 
+### Figures
+
+The figures made while reading the photographs in sessions 1–3 are in [`ai-content/`](ai-content/README.md), rebuilt from each session's logged image code.
+
 ## Questions for you
 
 1. Given that the XPL HDR view shows the rim and bars sharing one grey, should Image 7 remain the lead example for Structure A?
