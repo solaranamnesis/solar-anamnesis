@@ -11,7 +11,7 @@
 | 3 | Image analysis II | Carbonaceous, non-carbonaceous and Appendix stones; fold the results back into "Frequently raised Criticisms." | **done** |
 | 4 | Argument calibration | A-1, A-2, A-5 to A-16; the optical-behaviour statement at Test three (Q-1); specimen table (class, fall or find) | **done** |
 | 5 | Mechanical and consistency fixes | T-table, G-7 to G-11, D-items, broken TOC anchor (X-2), self-reference (X-3), C-9 | **done** |
-| 6 | Source check and close-out | V-items against your transcription repositories; final pass over the criticisms and Appendix | pending |
+| 6 | Source check and close-out | V-items against your transcription repositories; final pass over the criticisms and Appendix | **done**, with gaps listed below |
 
 ### Rubric for sessions 2 and 3 (fixed before looking)
 
@@ -246,6 +246,36 @@ Only a few entries were opened against their sources, and they yielded these. Se
 **In no session's scope; suggested for Session 6:** deep links for the six links that point to a repository root (G-3); one front-matter sentence saying whose the translations are (G-4); a count for Weinland's genera (V-19). Yours to decide: the Arrhenius heading (the 1908 English title over the 1906 Swedish edition) and the Flammarion and Rose heading years.
 
 **Checks:** all 351 internal links resolve and all 48 Summary quotations match (checked by script).
+
+### Session 6
+
+Four AI readers checked the Literature entries: 1803–1916 against your transcriptions, 1961–2020 against web-search excerpts only. About 140 errors and misquotations are corrected in commit `25ff389`. I spot-checked the riskier ones; the rest rest on the readers' source quotations, so **please read the diff**.
+
+**Changes that affect the argument** (the Summary is updated where it repeated them):
+
+- Berzelius: his verdict on life was a cautious "no", not agnosticism.
+- Chladni: he does not say that heating was superficial; he says it was uneven.
+- Fitch et al. 1962: they did test the light fraction and read its spheres as sulfur and hydrocarbon droplets. The paragraph saying they never did is replaced.
+- VanLandingham: Claus and Nagy had already run non-carbonaceous controls, so his is not the first.
+- Flight: seven falls and three finds, not nine falls.
+- Karsten was Hahn's friend, not independent of him.
+- Also: Palik was a woman; the Mighei mass is 7.948 kg, not 7,948 kg; Structure E's Vogt figure shows a living coral.
+
+Also done: deep links (G-3); a translation sentence with a TODO (G-4); TODOs on the fusion-crust thickness (V-36), two names not found in Hahn, and Gümbel's crust figure; one cross-reference in "Frequently raised Criticisms". V-19: Weinland's sixteen genera are confirmed. The other outside citations in the Criticisms were checked through web search and hold.
+
+**Not checked:** the Orgueil dossier, Daubrée's _Complément_, Richter and most of Haidinger; the content of Arrhenius and Kirkpatrick; most of both VanLandingham papers, Pflug, Wickramasinghe 2013 and Hoover 2020; the Claus and Nagy counts (D-11).
+
+**Reported but left as written** (smaller imprecisions, your choice):
+
+- "that it really rained stones" (Biot, also in the Summary) renders _il est tombé des pierres_.
+- Flight: "participant observer" (he relied partly on a newspaper); "crystalline organic matter" (mostly sulfur); "complete inventory" (some detections are omitted); the Palstercamp conjecture is reported as others'.
+- Smith: "true graphites" overstates "much nearer to the graphites"; Roscoe's figures are not called corroboration.
+- Helmholtz: "scientific reason" is "scientific procedure" in German. Cohn: "no bigger" is "not much bigger".
+- Gümbel 1875: the comparison table is of the same fall, not other falls.
+- Hahn: "nineteen falls and one find" (also in the Summary) totals 20, but his list has 19 while his introduction says 20.
+- Chladni: the blood-red remark is about the Baffin snow, not the older falls.
+
+**Still yours to decide:** the Arrhenius heading (1908 English title over the 1906 Swedish edition) and the Flammarion and Rose heading years.
 
 ### Figures
 
