@@ -338,6 +338,7 @@
     - [Northwest Africa 12009.](#northwest-africa-12009)
     - [Northwest Africa 5205.](#northwest-africa-5205)
     - [Northwest Africa 4216.](#northwest-africa-4216)
+  - [Specimens: Class and Fall or Find.](#specimens-class-and-fall-or-find)
   - [Image Analysis of Structures A to H.](#image-analysis-of-structures-a-to-h)
     - [Analysis of Structure A.](#analysis-of-structure-a)
     - [Analysis of Structure B.](#analysis-of-structure-b)
@@ -2186,7 +2187,7 @@ The first part of this section presents some newly discovered individual specime
 
 An AI reading of the photographs cited for these Structures is given in the Appendix, under [Image Analysis of Structures A to H.](#image-analysis-of-structures-a-to-h)
 
-The stones named below fall into two groups that this book keeps apart, as the Summary explains. In the carbonaceous chondrites (Allende; Northwest Africa 5930, 2224 and 3118; Dar al Gani 1040) the forms lie in the kind of stone that carries the organic chemistry, though no chemistry has been measured on these sections. In the ordinary chondrites (Saratov, Knyahinya and others) the forms belong to the class that Hahn claimed and Vogt answered with chondrule mineralogy; they are offered as observations toward the cumulative case.<!-- TODO(author): which group carries your main claim (Q-4)? -->
+The stones named below fall into two groups that this book keeps apart, as the Summary explains. In the carbonaceous chondrites (Allende; Northwest Africa 5930, 2224 and 3118; Dar al Gani 1040) the forms lie in the kind of stone that carries the organic chemistry, though no chemistry has been measured on these sections. In the ordinary chondrites (Saratov, Knyahinya and others) the forms belong to the class that Hahn claimed and Vogt answered with chondrule mineralogy; they are offered as observations toward the cumulative case. Structure A is described from carbonaceous chondrites only, B and F from both groups, and C, D, E, G and H from ordinary chondrites only.<!-- TODO(author): which group carries your main claim (Q-4)? -->
 
 In each description, what can be seen in the photographs should be kept apart from what I take it to mean. Names of living groups, and suggestions of function such as feeding, rooting or reproduction, are tentative interpretations. The letters A to H are the names of the forms; a resemblance to a living group is a resemblance of shape, not a claim of kinship or descent.
 
@@ -2458,7 +2459,7 @@ Nor need life have been there before the melt. Once a lava cools, organisms can 
 
 **My answer.** The affair is real, and every claim about Orgueil has to carry its provenance with it. Three things limit what contamination can explain. A crystalline grain that lands on a slide would usually answer polarized light differently from the mineral beneath it, which rules out some contamination at the bench, though not contamination of the stone before it was cut. Glass, bubbles and opal, the silica of diatom shells, leave polarized light unchanged, so this test cannot exclude them. One form, in [Calama 005 Image 14](https://flic.kr/p/RBKqeb), has the outline of a diatom, and until [tested](#what-the-second-set-shows) it cannot be counted as evidence.<!-- TODO(author): can you focus through this form, and have it analyzed (Raman or electron microscope)? --> The very low nitrogen that Hoover reports on freshly broken surfaces of Orgueil and related stones argues against recent biology, though it cannot exclude an ancient terrestrial contaminant, and it was not measured on my sections. And the forms I describe recur in independent stones prepared independently.
 
-**Still open.** Many of the Northwest Africa stones are finds, which lay on the ground for an unknown time. The weight should fall on observed falls, such as Allende, Murchison, Moss, Kainsaz, Saratov and Knyahinya, and on forms enclosed in unfractured mineral rather than along cracks.
+**Still open.** Many of the Northwest Africa stones are finds, which lay on the ground for an unknown time. The weight should fall on observed falls, such as Allende, Murchison, Moss, Kainsaz, Saratov, Knyahinya, Borkut and Aba Panu (see the [table of specimens](#specimens-class-and-fall-or-find)), and on forms enclosed in unfractured mineral rather than along cracks.
 
 ## Heat would have destroyed any fossil.
 
@@ -2666,6 +2667,63 @@ A cross-polarized light version of this thin section can also be seen in gigapix
 [Northwest Africa 4216 Thin Section, visible light.](https://flic.kr/p/2hisyF6)
 
 [Northwest Africa 4216 Thin Section, cross-polarized light.](https://flic.kr/p/2hisytC)
+
+## Specimens: Class and Fall or Find.
+
+This table holds every stone named in this book as evidence or listed with photographs: 50 stones, of which 8 are observed falls. Falls come first, since less of their history on the ground is unknown. Every numbered desert stone, including all the Northwest Africa stones, is a find. In a class, the digit is the petrologic type: 3 was heated least on the parent body, 4 to 6 progressively more. Classes come from the labels on the author's photograph pages or, where there is none, from NASA's [Meteorite Landings data](https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-06-11), compiled from the Meteoritical Society's records, which also gives the years of the falls except Aba Panu's. That year and the class of Northwest Africa 11344 were found by web search. "Group only" means the exact class has not been checked.<!-- TODO(author): check the classes, and add weathering grade, shock stage, section thickness and supplier for each stone (E-3, Q-6). -->
+
+| Stone | Class | Fall or find | Structures | Listed under |
+|---|---|---|---|---|
+| Allende | CV3 | Fall, 1969 | A, F | Carbonaceous |
+| Murchison | CM2 | Fall, 1969 | --- | Carbonaceous |
+| Kainsaz | CO3.2 | Fall, 1937 | --- | Carbonaceous |
+| Moss | CO3.6 | Fall, 2006 | --- | Carbonaceous |
+| Aba Panu | L3 | Fall, 2018 | --- | Appendix |
+| Borkut | L5 | Fall, 1852 | C | --- |
+| Knyahinya | L/LL5 | Fall, 1866 | C; Hahn's figure compared in E | Non-carbonaceous |
+| Saratov | L4 | Fall, 1918 | B, C, D | Non-carbonaceous |
+| Calama 005 | CO3 | Find | --- | Carbonaceous |
+| Chug Chug 009 | Ordinary (group only) | Find | --- | Appendix |
+| Clarendon (c) | L4 | Find | D | --- |
+| Dar al Gani 1040 | CV3 | Find | B | Carbonaceous |
+| Julesburg | L3.6 | Find | --- | Non-carbonaceous |
+| Korra Korrabes | H3 | Find | --- | Non-carbonaceous |
+| Moorabie | L3.8-an | Find | --- | Non-carbonaceous |
+| Santa Vitória do Palmar | L3 | Find | D | --- |
+| Selma | H4 | Find | B | --- |
+| Northwest Africa 801 | CR2 | Find | --- | Appendix |
+| Northwest Africa 960 | Ordinary, type 3, anomalous | Find | --- | Appendix |
+| Northwest Africa 2086 | CV3 | Find | --- | Appendix |
+| Northwest Africa 2097 | LL(L)3 | Find | D | --- |
+| Northwest Africa 2224 | CV3 | Find | A, B | Carbonaceous |
+| Northwest Africa 2364 | CV3 | Find | --- | Introduction |
+| Northwest Africa 2892 | H/L3 | Find | B, D, E | Non-carbonaceous |
+| Northwest Africa 3118 | CV3 | Find | A | Carbonaceous |
+| Northwest Africa 4126 | L6 | Find | D | --- |
+| Northwest Africa 4216 | LL3 | Find | --- | Appendix |
+| Northwest Africa 4560 | LL3.2 | Find | --- | Appendix |
+| Northwest Africa 4723 | L3 | Find | --- | Non-carbonaceous |
+| Northwest Africa 4910 | LL3.1 | Find | D | Non-carbonaceous |
+| Northwest Africa 5205 | LL3.2 | Find | --- | Appendix |
+| Northwest Africa 5239 | CV3 | Find | --- | Appendix |
+| Northwest Africa 5677 | Ordinary (group only) | Find | --- | Appendix |
+| Northwest Africa 5910 | Ordinary (group only) | Find | --- | Appendix |
+| Northwest Africa 5930 | CV3 | Find | A, B | Carbonaceous |
+| Northwest Africa 6211 | Ordinary (group only) | Find | --- | Appendix |
+| Northwest Africa 6445 | CO3.1 | Find | --- | Carbonaceous |
+| Northwest Africa 7171 | Ordinary (group only) | Find | --- | Non-carbonaceous, Appendix |
+| Northwest Africa 7302 | CK (group only) | Find | --- | Non-carbonaceous |
+| Northwest Africa 7859 | L3 | Find | --- | Non-carbonaceous |
+| Northwest Africa 8038 | CO (group only) | Find | --- | Appendix |
+| Northwest Africa 8345 | CO3.2 | Find | --- | Carbonaceous |
+| Northwest Africa 8773 | LL3 | Find | G | Non-carbonaceous |
+| Northwest Africa 10214 | LL3 | Find | --- | Appendix |
+| Northwest Africa 10669 | LL3 | Find | --- | Non-carbonaceous |
+| Northwest Africa 11038 | L3 | Find | --- | Appendix |
+| Northwest Africa 11344 | L3-4 | Find | H | Non-carbonaceous |
+| Northwest Africa 12009 | Ordinary (group only) | Find | --- | Appendix |
+| Northwest Africa 12590 | CV (group only) | Find | --- | Appendix |
+| Northwest Africa 12692 | LL3.00 | Find | --- | Non-carbonaceous |
 
 ## Image Analysis of Structures A to H.
 
