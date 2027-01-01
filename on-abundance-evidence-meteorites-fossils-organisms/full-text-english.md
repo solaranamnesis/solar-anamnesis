@@ -8,6 +8,8 @@
 
 ### Solar Anamnesis images are released under CC Attribution-NonCommercial-NoDerivatives 4.0 International.
 
+Quotations from sources in other languages are given in working translation unless stated otherwise.<!-- TODO(author): are these translations your own, and were AI tools used? Say so here if you wish (G-4). -->
+
 ---
 
 ## Table of Contents
@@ -923,7 +925,7 @@ For the present work, Cohn's testimony performs three functions that none of the
 
 ---
 
-### 1875 - [On the Nature of the Stone Meteorites from the Fall of February 12, 1875 in Iowa County North America](https://github.com/solaranamnesis/Karl-Wilhelm-von-Gumbel) by Karl Wilhelm von Gümbel
+### 1875 - [On the Nature of the Stone Meteorites from the Fall of February 12, 1875 in Iowa County North America](https://github.com/solaranamnesis/Karl-Wilhelm-von-Gumbel/blob/master/Iowa-Steinmeteoriten/full-text-german-gfm.md) by Karl Wilhelm von Gümbel
 
 With Cohn the case for transport is complete on paper: chemistry has supplied the organic substratum, physics the mechanism, evolution the motive, and microbiology the passenger. The next witness turns from argument to the stones. Gümbel, the Munich mineralogist, describes a fresh chondritic fall, the shower of 12 February 1875 in Iowa, with every resource of petrography. His description, and his reading of the chondrules, become the standard against which Hahn's claims will later be measured.
 
@@ -1071,7 +1073,7 @@ Flight's own summary judgment is the natural closing text of the classical recor
 
 ---
 
-### 1878 - [About the Stone Meteorites Found in Bavaria](https://github.com/solaranamnesis/Karl-Wilhelm-von-Gumbel) by Karl Wilhelm von Gümbel
+### 1878 - [About the Stone Meteorites Found in Bavaria](https://github.com/solaranamnesis/Karl-Wilhelm-von-Gumbel/blob/master/Bayern-Steinmeteoriten/full-text-german-gfm.md) by Karl Wilhelm von Gümbel
 
 Flight's catalogue left the chemical case abundant and the biological one empty: no plant, no seed, no sedimentary structure had been found in any stone. The first systematic search for such structure is Gümbel's. In February 1878 he describes five Bavarian falls, turns his thin sections on two carbonaceous stones, reports finding no organic structure, and closes with the sentence of hope that Hahn will quote.
 
@@ -1283,7 +1285,7 @@ For this series, the document performs three functions. It fixes **the high-wate
 
 ---
 
-### 1881 - [The Meteorite and its Organisms](https://github.com/solaranamnesis/Hermann-Karsten) by Hermann Karsten
+### 1881 - [The Meteorite and its Organisms](https://github.com/solaranamnesis/Hermann-Karsten/blob/master/DIE-METEORITE-UND-IHRE-ORGANISMEN/full-text-german-gfm.md) by Hermann Karsten
 
 The exchange in _Das Ausland_ was not the only reaction to Hahn's book in 1881. At about the same time, in the weekly _Die Natur_, the botanist Hermann Karsten published an essay that stands outside it, with no awareness of Weinland or Rzehak. He is the one witness so far whose own examination of a section leads to a verdict that is neither Hahn's nor the mineralogists': organized, but not a coral.
 
@@ -1333,7 +1335,7 @@ For the series, then, Karsten performs the office of showing the affirmative tra
 
 ---
 
-### 1882 - [About the Animal Remains Discovered in the Meteorites](https://github.com/solaranamnesis/David-Friedrich-Weinland) by David F. Weinland
+### 1882 - [About the Animal Remains Discovered in the Meteorites](https://github.com/solaranamnesis/David-Friedrich-Weinland/blob/master/Uber-die-in-Meteoriten-entdeckten-Tierreste/full-text-german-gfm.md) by David F. Weinland
 
 Weinland's notices of 1881 were short and polemical. In 1882 he published the full account: a brochure, with a formal taxonomy of some fifty species, that shows the fossil interpretation at its greatest extent in the nineteenth century.
 
@@ -1359,7 +1361,7 @@ The historiographical treatment of Weinland's brochure must be exacting, for its
 
 ---
 
-### 1882 - [The Alleged Organisms of the Meteorites](https://github.com/solaranamnesis/Karl-Christoph-Vogt) by Carl Vogt
+### 1882 - [The Alleged Organisms of the Meteorites](https://github.com/solaranamnesis/Karl-Christoph-Vogt/blob/master/Les%20Pr%C3%A9tendus%20Organismes%20des%20M%C3%A9t%C3%A9orites/full-text-french-gfm.md) by Carl Vogt
 
 #### Carl Vogt 1882: Les Prétendus Organismes des Météorites (The Alleged Organisms of the Meteorites) --- A Counter-Argument.
 
@@ -1429,7 +1431,7 @@ For the nineteenth-century arc of the section, Vogt completes the dialectic: cer
 
 ---
 
-### 1906 - [Worlds in the Making](https://github.com/solaranamnesis/svante-august-arrhenius) by Svante Arrhenius
+### 1906 - [Worlds in the Making](https://github.com/solaranamnesis/svante-august-arrhenius/blob/main/worlds-in-making/full-text-swedish-gfm.md) by Svante Arrhenius
 
 After 1882 the matter lapsed: no communal test of the structures was made, and the fossil claim passed out of the literature. What survived was the idea that life might travel between worlds. In 1906 Svante Arrhenius, a Nobel laureate in chemistry writing for the general reader, gives that idea the physical mechanism it had lacked: spores driven through space by the pressure of sunlight.
 
@@ -1467,7 +1469,7 @@ Nevertheless, Arrhenius's contribution endures as a **pivotal theoretical bridge
 
 ---
 
-### 1916 - [The Nummulosphere. Part 3: The Ocean Floor or Benthoplankton](https://github.com/solaranamnesis/randolph-kirkpatrick) by Randolph Kirkpatrick
+### 1916 - [The Nummulosphere. Part 3: The Ocean Floor or Benthoplankton](https://github.com/solaranamnesis/randolph-kirkpatrick/blob/main/nummulosphere/part-3-full-text-english-gfm.md) by Randolph Kirkpatrick
 
 Arrhenius had taken the question of life in meteorites out of the thin section altogether. Ten years later it returns there in an extreme form. Randolph Kirkpatrick, working from the British Museum's meteorite sections, argues that meteorites are, like granite, basalt, and limestone, made of the shells of a single foraminifer, the nummulite. His treatise is the nearest thing in this series to a **cautionary tale**: Hahn's method, pushed past what any reader could accept.
 
@@ -2449,7 +2451,7 @@ Nor need life have been there before the melt. Once a lava cools, organisms can 
 
 **The objection.** In cross-polarized light, parts of these forms brighten and darken together with their host, as one crystal does. A crystal that grew as a skeleton, as barred olivine does, looks exactly like this.
 
-**My answer.** Optical continuity on its own does not settle the question either way. Living skeletons can also behave as single crystals (the porous calcite plates of sea urchins and crinoids are a familiar example), and so can skeletal crystals grown from a melt. What would count is a boundary that follows the walls of the structure against the geometry of the crystal. A like test has been used on Earth: one reason given for reading the filaments in Devonian basalt as biological is that they run independently of crystal faces and cleavage ([Peckmann and colleagues, 2008](https://pubmed.ncbi.nlm.nih.gov/18380875/)). In the thin section of Northwest Africa 2892 the optical boundaries follow the form's own inner structure.
+**My answer.** Optical continuity on its own does not settle the question either way. Living skeletons can also behave as single crystals (the porous calcite plates of sea urchins and crinoids are a familiar example), and so can skeletal crystals grown from a melt. What would count is a boundary that follows the walls of the structure against the geometry of the crystal. A like test has been used on Earth: one reason given for reading the filaments in Devonian basalt as biological is that they run independently of crystal faces and cleavage ([Peckmann and colleagues, 2008](https://pubmed.ncbi.nlm.nih.gov/18380875/)). In the thin section of Northwest Africa 2892 the optical boundaries follow the form's own inner structure, although the AI [reading of Structure B](#analysis-of-structure-b) takes the boundaries it examined there for ordinary grain boundaries.
 
 **Still open.** Photographs of each form in cross-polarized light at several stage angles. A boundary that belongs to the object turns with the specimen; the dark cross of a radiating crystal fan stays aligned with the polarizers.
 
