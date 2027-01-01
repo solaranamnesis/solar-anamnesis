@@ -279,7 +279,7 @@ Also done: deep links (G-3); a translation sentence with a TODO (G-4); TODOs on 
 
 ### Figures
 
-The figures made while reading the photographs in sessions 1–3 are in [`ai-content/`](ai-content/README.md), rebuilt from each session's logged image code.
+The figures made while reading the photographs in sessions 1–3 are in [`ai-content/`](ai-content/README.md), rebuilt from each session's logged image code. The Appendix of `full-text-english.md` lists them under "Supplementary Figures." as Figures 1–64.
 
 ## Questions for you
 
