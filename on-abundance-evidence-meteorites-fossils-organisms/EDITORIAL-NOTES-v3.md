@@ -10,7 +10,7 @@
 | 2 | Image analysis I | Structures A–H: every cited photograph, with plane/cross-polarized pairs where they exist; new Appendix section | **done** |
 | 3 | Image analysis II | Carbonaceous, non-carbonaceous and Appendix stones; fold the results back into "Frequently raised Criticisms." | **done** |
 | 4 | Argument calibration | A-1, A-2, A-5 to A-16; the optical-behaviour statement at Test three (Q-1); specimen table (class, fall or find) | **done** |
-| 5 | Mechanical and consistency fixes | T-table, G-7 to G-11, D-items, broken TOC anchor (X-2), self-reference (X-3), C-9 | pending |
+| 5 | Mechanical and consistency fixes | T-table, G-7 to G-11, D-items, broken TOC anchor (X-2), self-reference (X-3), C-9 | **done** |
 | 6 | Source check and close-out | V-items against your transcription repositories; final pass over the criticisms and Appendix | pending |
 
 ### Rubric for sessions 2 and 3 (fixed before looking)
@@ -217,7 +217,35 @@ Every point, as column.row, number and code (X = dropped):
 - The Summary accepts Vogt's reading of composition for ordinary chondrites, and five of your eight Structures are only there.
 - **Aba Panu** is an observed fall of type L3, your least-heated ordinary fall and a good test of the ordinary-chondrite claim. Its photographs are in your store and were not read. Borkut is also a fall.
 
-**Sources and limits.** Classes: labels on your store's gigapixel page, then [NASA's Meteorite Landings data](https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-06-11). The Meteoritical Bulletin does not resolve from here. Aba Panu's fall year and the NWA 11344 type come from web search results. Nine stones have a group only, from your store's folders. X-2 (broken TOC anchor) needs nothing: all internal links resolve.
+**Sources and limits.** Classes: labels on your store's gigapixel page, then [NASA's Meteorite Landings data](https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-06-11). The Meteoritical Bulletin does not resolve from here. Aba Panu's fall year and the NWA 11344 type come from web search results. Nine stones have a group only, from your store's folders. X-2 (broken TOC anchor) needs nothing: all internal links resolve. (This was wrong; fixed in Session 5.)
+
+### Session 5
+
+| Item | Status | Change in `full-text-english.md` |
+|---|---|---|
+| T-table | Applied | The remaining rows. "psuedomorphs" is left as written, with a TODO |
+| X-2 | Applied | The TOC link to Hahn 1880 was still broken |
+| G-7 to G-11 | Applied | Bokkeveld, Knyahinya, Mighei, Widmanstätten, Polycystina, _Comptes rendus_, Karl Wilhelm von Gümbel. "Kelvin" now appears only at the first mention of Thomson and inside a quotation |
+| D-2, D-3, D-10, D-13, D-22, D-23 | Applied | Section counts attributed; Alais 1806 and 670 mg; Roscoe's figures are ratios; [_sic_]; "more than tenfold" |
+| D-9 | Reworded, TODO | The text said Widmanstätten patterns cannot be made artificially. Laboratory alloys have produced them on a fine scale ([Goldstein and Doan, 1972](https://doi.org/10.1016/0016-7037(72)90120-2); checked through web search only) |
+| D-6, D-7, D-8, D-16, D-17 | Checked against the sources | Rzehak has _succès de rires unanimes_; 27.41 % is Gümbel's own report of Smith; Mohr's item 6 matches; Mohr spells "Tolucca"; Zöllner answered Thomson, not the reverse |
+| X-1 | Applied | Three references to an unwritten "reception history" removed |
+| X-3, Q-8 | Applied, please confirm | "book" in the front matter and Introduction, "the present work" in the entries |
+| C-9 | Applied | Album links uniform; Julesburg no longer repeats Knyahinya word for word; the Moorabie sentence is marked as your reading, with a TODO |
+| Carried-over typos | Applied | Unbalanced "Feldspat (?)" parenthesis; "aluminum" |
+
+**Errors found while checking sources (on none of the lists; please read)**
+
+- Mohr tested **twelve** irons, not thirteen. Pultusk is a stone.
+- Mohr's footnote lists **nineteen** specimens besides Parnallee, not fourteen.
+- In the Flight entry, "moss-grown fragments" and "not unscientific" are from Thomson's **1871** Edinburgh address, not the 1877 Plymouth meeting.
+- The Orgueil dossier calls Triger "M.", not "abbé".
+
+Only a few entries were opened against their sources, and they yielded these. Session 6 should read the others.
+
+**In no session's scope; suggested for Session 6:** deep links for the six links that point to a repository root (G-3); one front-matter sentence saying whose the translations are (G-4); a count for Weinland's genera (V-19). Yours to decide: the Arrhenius heading (the 1908 English title over the 1906 Swedish edition) and the Flammarion and Rose heading years.
+
+**Checks:** all 351 internal links resolve and all 48 Summary quotations match (checked by script).
 
 ### Figures
 
@@ -238,8 +266,12 @@ The figures made while reading the photographs in sessions 1–3 are in [`ai-con
 11. Is the paragraph after Test three right about each form's optics (Q-1)? For NWA 2892, which boundaries do you mean?
 12. Which group carries your main claim, carbonaceous or ordinary chondrites (Q-4)?
 13. Will you add side-by-side panels with sponges and larvae, or keep the narrower promise in "What Follows."?
+14. The Widmanstätten aside in the Mohr Assessment: keep it as reworded, or cut it?
+15. Moorabie: do you mean that chondrules are fossils, or that they are not but are mistaken for them?
+16. Northwest Africa 8773: is "psuedomorphs" meant to be "pseudopods"?
+17. "Book" or "paper" (Q-8)? The text now says "book", as your Introduction did; your editorial response calls it a paper.
 
-TODO comments in the manuscript also ask about blinded classification (Q-10), origin scenario (Q-5), sizes (Q-2, Q-7) and provenance (Q-6). The rest (Q-8, Q-9) are added as later sessions reach them.
+TODO comments in the manuscript also ask about blinded classification (Q-10), origin scenario (Q-5), sizes (Q-2, Q-7) and provenance (Q-6). Archiving (Q-9) is covered below.
 
 ## A note on archiving
 
