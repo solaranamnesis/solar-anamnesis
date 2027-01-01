@@ -9,7 +9,7 @@
 | 1 | Setup and the first objections | This plan and PR; photograph access; literature on synthetic chondrules; A-3 and A-4; first draft of "Frequently raised Criticisms." | **done** |
 | 2 | Image analysis I | Structures A–H: every cited photograph, with plane/cross-polarized pairs where they exist; new Appendix section | **done** |
 | 3 | Image analysis II | Carbonaceous, non-carbonaceous and Appendix stones; fold the results back into "Frequently raised Criticisms." | **done** |
-| 4 | Argument calibration | A-1, A-2, A-5 to A-16; the optical-behaviour statement at Test three (Q-1); specimen table (class, fall or find) | pending |
+| 4 | Argument calibration | A-1, A-2, A-5 to A-16; the optical-behaviour statement at Test three (Q-1); specimen table (class, fall or find) | **done** |
 | 5 | Mechanical and consistency fixes | T-table, G-7 to G-11, D-items, broken TOC anchor (X-2), self-reference (X-3), C-9 | pending |
 | 6 | Source check and close-out | V-items against your transcription repositories; final pass over the criticisms and Appendix | pending |
 
@@ -193,6 +193,32 @@ Every point, as column.row, number and code (X = dropped):
 
 **Not in the store:** the annotated NWA 7859 image (`2oFDYmE`), as before.
 
+### Session 4
+
+| Item | Status | Change in `full-text-english.md` |
+|---|---|---|
+| A-1 | Applied | The Introduction now says what the Hoover assessment says about nitrogen |
+| A-2 | Applied, note corrected | The Introduction now uses the Berzelius entry's wording. The original is Swedish (_organiska kroppars tillvaro_, "existence of organic bodies"), so that entry was already faithful; only "organic life" was wrong |
+| A-5 | Applied | A is from carbonaceous stones only; B and F from both; **C, D, E, G and H from ordinary chondrites only** |
+| A-6, A-7 | Applied, partly | New [table of specimens](full-text-english.md#specimens-class-and-fall-or-find); heat conclusion in the Summary scoped. Weathering grade, shock stage and supplier still needed |
+| A-8, Q-2 | Partly | Preservation objection named; no sizes are available |
+| A-9 | Applied lightly | One paragraph separates description from interpretation; softened D (iron), E (curvature), F (chambers), G (preservation). Your descriptions were not restructured |
+| A-10 | Applied | Summary conclusion 6 scoped; list of non-living explanations under "Shape alone proves nothing." |
+| A-11 | Partly (session 3) | A full census needs a petrologist |
+| A-12 | Applied | Stones counted per Structure; E, G and H are single stones, all finds |
+| A-13, A-14 | Applied | Hoover 2020 register and 2011 reception; ALH84001 "contested", with McKay et al. 1996 |
+| A-15 | Applied | Promise of side-by-side panels narrowed; pointer to an unwritten chapter replaced with the Montauban facts |
+| A-16 | Applied | "Fossils are well preserved" made conditional; NWA 7171 TODO |
+| Q-1 | Drafted from your descriptions | New paragraph after Test three; please confirm |
+| Not in the plan | Applied | The Introduction still said polarized light exposes bench contaminants; glass, bubbles and opal are now excepted |
+
+**Worth your attention**
+
+- The Summary accepts Vogt's reading of composition for ordinary chondrites, and five of your eight Structures are only there.
+- **Aba Panu** is an observed fall of type L3, your least-heated ordinary fall and a good test of the ordinary-chondrite claim. Its photographs are in your store and were not read. Borkut is also a fall.
+
+**Sources and limits.** Classes: labels on your store's gigapixel page, then [NASA's Meteorite Landings data](https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-06-11). The Meteoritical Bulletin does not resolve from here. Aba Panu's fall year and the NWA 11344 type come from web search results. Nine stones have a group only, from your store's folders. X-2 (broken TOC anchor) needs nothing: all internal links resolve.
+
 ### Figures
 
 The figures made while reading the photographs in sessions 1–3 are in [`ai-content/`](ai-content/README.md), rebuilt from each session's logged image code.
@@ -209,8 +235,11 @@ The figures made while reading the photographs in sessions 1–3 are in [`ai-con
 8. Can you focus through the diatom-like form in Calama 005 Image 14, and have it analyzed (Raman or electron microscope)? Is it on the crystal or inside it?
 9. Can you photograph the rosettes in Kainsaz Image 43 at higher magnification, or have their composition measured?
 10. Is NWA 7302 a CK chondrite, as its store folder says? If so, should it move to the carbonaceous list?
+11. Is the paragraph after Test three right about each form's optics (Q-1)? For NWA 2892, which boundaries do you mean?
+12. Which group carries your main claim, carbonaceous or ordinary chondrites (Q-4)?
+13. Will you add side-by-side panels with sponges and larvae, or keep the narrower promise in "What Follows."?
 
-TODO comments in the manuscript also ask about blinded classification (Q-10), origin scenario (Q-5), sizes (Q-2, Q-7) and provenance (Q-6). The rest (Q-1, Q-4, Q-8, Q-9) are added as later sessions reach them.
+TODO comments in the manuscript also ask about blinded classification (Q-10), origin scenario (Q-5), sizes (Q-2, Q-7) and provenance (Q-6). The rest (Q-8, Q-9) are added as later sessions reach them.
 
 ## A note on archiving
 
